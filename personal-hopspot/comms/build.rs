@@ -32,6 +32,12 @@ fn main() {
     let Some(app_main) = kotlin_dir.ancestors().nth(4) else {
         return;
     };
+    let drawable = app_main.join("res").join("drawable");
+    let _ = fs::create_dir_all(&drawable);
+    let _ = fs::copy(
+        Path::new("android/res/drawable/ic_stat_n10a.png"),
+        drawable.join("ic_stat_n10a.png"),
+    );
     let xml = app_main.join("res").join("xml");
     let _ = fs::create_dir_all(&xml);
     let _ = fs::copy(
@@ -46,9 +52,6 @@ fn main() {
         Path::new("android/res/xml/usb_accessory_filter.xml"),
         xml.join("usb_accessory_filter.xml"),
     );
-    let manifest = app_main.join("AndroidManifest.xml");
-    ensure_photo_provider(&manifest);
-    ensure_usb_attachment(&manifest);
 }
 
 /// Mac links the picture codec. Android uses the phone's own encoder instead.
@@ -223,61 +226,4 @@ fn commit_id() -> Option<String> {
     } else {
         Some(sha.to_string())
     }
-}
-
-fn ensure_photo_provider(manifest: &Path) {
-    let Ok(text) = fs::read_to_string(manifest) else {
-        return;
-    };
-    if text.contains("androidx.core.content.FileProvider") {
-        return;
-    }
-    let provider = r#"
-        <provider
-            android:name="androidx.core.content.FileProvider"
-            android:authorities="org.personal.prns.comms.fileprovider"
-            android:exported="false"
-            android:grantUriPermissions="true">
-            <meta-data
-                android:name="android.support.FILE_PROVIDER_PATHS"
-                android:resource="@xml/file_paths" />
-        </provider>
-"#;
-    if !text.contains("</application>") {
-        return;
-    }
-    let updated = text.replacen(
-        "</application>",
-        &format!("{provider}    </application>"),
-        1,
-    );
-    let _ = fs::write(manifest, updated);
-}
-
-fn ensure_usb_attachment(manifest: &Path) {
-    let Ok(text) = fs::read_to_string(manifest) else {
-        return;
-    };
-    if text.contains("USB_DEVICE_ATTACHED") {
-        return;
-    }
-    let filters = r#"
-            <intent-filter>
-                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
-            </intent-filter>
-            <intent-filter>
-                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" />
-            </intent-filter>
-            <meta-data
-                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
-                android:resource="@xml/usb_device_filter" />
-            <meta-data
-                android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
-                android:resource="@xml/usb_accessory_filter" />
-"#;
-    if !text.contains("</activity>") {
-        return;
-    }
-    let updated = text.replacen("</activity>", &format!("{filters}        </activity>"), 1);
-    let _ = fs::write(manifest, updated);
 }
