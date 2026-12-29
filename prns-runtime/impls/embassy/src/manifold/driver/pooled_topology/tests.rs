@@ -1139,6 +1139,150 @@ fn pooled_ingress_retains_live_counts_and_phy_and_rejects_bad_ifac_envelopes() {
 }
 
 #[test]
+fn a_removed_fleet_member_may_return_and_other_removals_are_forgotten() {
+    use super::departure_for_removed_interface;
+    use crate::engine::Departure;
+    use crate::interfaces::InterfaceKind;
+
+    let bluetooth_peer = InterfaceId::from_channel_tag(InterfaceKind::BluetoothPeer, b"house");
+    let wifi_peer = InterfaceId::from_channel_tag(InterfaceKind::WifiPeer, b"lan");
+    let lora = InterfaceId::from_channel_tag(InterfaceKind::LoRa, b"radio");
+    let unnamed = InterfaceId::new([0xA1; 8]);
+
+    assert_eq!(
+        departure_for_removed_interface(bluetooth_peer),
+        Departure::MayReturn
+    );
+    assert_eq!(
+        departure_for_removed_interface(wifi_peer),
+        Departure::MayReturn
+    );
+    assert_eq!(departure_for_removed_interface(lora), Departure::Forgotten);
+    assert_eq!(
+        departure_for_removed_interface(unnamed),
+        Departure::Forgotten
+    );
+}
+
+#[derive(Clone, Copy)]
+enum PeerRouteCase {
+    HoldAfterRemoval,
+    ReturnBeforeGraceEnds,
+    ExpireWhileAbsent,
+}
+
+fn drive_peer_route(id: InterfaceId, case: PeerRouteCase) -> usize {
+    let mut engine = EngineState::<TestStorageLayout>::default();
+    pin_transport_id(&mut engine, TEST_TRANSPORT_ID);
+    let clock = Rc::new(Cell::new(1_000));
+    let mut host = ManualHost(clock.clone());
+    let notify = Channel::<CriticalSectionRawMutex, InterfaceId, 4>::new();
+    let commands = Channel::<CriticalSectionRawMutex, IssuedCommand, 1>::new();
+    let responses = Channel::<CriticalSectionRawMutex, ResourceResponse<0>, 1>::new();
+    let path_page_reply = Signal::new();
+    let lifecycle = Channel::<CriticalSectionRawMutex, InterfaceLifecycle, 1>::new();
+    let mut descriptors = HeaplessVec::<InterfaceDescriptor, 2>::new();
+    let (tx, rx) = leaked_grant_lane::<EMBEDDED_MAX_WIRE_FRAME_LEN>(2);
+    let (out_tx, _) = leaked_grant_lane::<EMBEDDED_MAX_WIRE_FRAME_LEN>(2);
+    let mut inbound = HeaplessVec::new();
+    assert!(inbound
+        .push((
+            id,
+            Box::leak(Box::new(rx)) as &'static mut dyn ManifoldLaneReader
+        ))
+        .is_ok());
+    let mut egress = PooledEgress::<1>::new();
+    assert!(egress.push(id, Box::leak(Box::new(out_tx))).is_ok());
+    let mut ifacs = HeaplessVec::new();
+    let mut persistence = NoManifoldPersistence;
+    let routes = {
+        let mut manifold = Box::pin(run_pooled(
+            &mut engine,
+            &mut host,
+            PooledWiring {
+                descriptors: &mut descriptors,
+                ifacs: &mut ifacs,
+                inbound: &mut inbound,
+                frame_accounting_statuses: &[],
+                egress: &mut egress,
+                notify: notify.receiver(),
+                commands: commands.receiver(),
+                resource_responses: responses.receiver(),
+                path_page_reply: &path_page_reply,
+                lifecycle: lifecycle.receiver(),
+            },
+            |_| {},
+            crate::manifold::decline_all(),
+            &NoInterfaceInspectionStore,
+            &mut persistence,
+        ));
+        poll_pending(manifold.as_mut());
+        let mut tx = tx;
+        assert!(lifecycle
+            .try_send(InterfaceLifecycle::Add {
+                descriptor: descriptor(id),
+            })
+            .is_ok());
+        poll_pending(manifold.as_mut());
+        tx.try_grant()
+            .expect("the announce lane has room")
+            .fill_for(id, &bytes_from_hex(RNS_1_4_2_ANNOUNCE));
+        tx.commit();
+        notify.try_send(id).expect("the notify lane has room");
+        poll_pending(manifold.as_mut());
+        assert!(lifecycle
+            .try_send(InterfaceLifecycle::Remove { id })
+            .is_ok());
+        poll_pending(manifold.as_mut());
+        match case {
+            PeerRouteCase::HoldAfterRemoval => {}
+            PeerRouteCase::ReturnBeforeGraceEnds => {
+                assert!(lifecycle
+                    .try_send(InterfaceLifecycle::Add {
+                        descriptor: descriptor(id),
+                    })
+                    .is_ok());
+                poll_pending(manifold.as_mut());
+                clock.set(1_000 + crate::engine::DEPARTED_INTERFACE_GRACE_MS + 1);
+                poll_pending(manifold.as_mut());
+            }
+            PeerRouteCase::ExpireWhileAbsent => {
+                clock.set(1_000 + crate::engine::DEPARTED_INTERFACE_GRACE_MS);
+                poll_pending(manifold.as_mut());
+            }
+        }
+        drop(manifold);
+        engine.route_count()
+    };
+    routes
+}
+
+#[test]
+fn a_departed_bluetooth_peer_keeps_its_route_through_the_return_grace() {
+    use crate::interfaces::InterfaceKind;
+
+    let peer = InterfaceId::from_channel_tag(InterfaceKind::BluetoothPeer, b"house");
+    let held = drive_peer_route(peer, PeerRouteCase::HoldAfterRemoval);
+    assert_eq!(held, 1, "the peer's route stays through the return grace");
+
+    let returned = drive_peer_route(peer, PeerRouteCase::ReturnBeforeGraceEnds);
+    assert_eq!(
+        returned, 1,
+        "the same peer id resumes the held route after it returns"
+    );
+
+    let expired = drive_peer_route(peer, PeerRouteCase::ExpireWhileAbsent);
+    assert_eq!(expired, 0, "the held route leaves when the grace ends");
+}
+
+#[test]
+fn removing_a_non_member_interface_still_drops_its_routes_at_once() {
+    let source = InterfaceId::new([0xA1; 8]);
+    let remaining = drive_peer_route(source, PeerRouteCase::HoldAfterRemoval);
+    assert_eq!(remaining, 0);
+}
+
+#[test]
 fn publication_refreshes_route_expiry_before_acknowledging_the_new_descriptor() {
     use crate::interfaces::InterfaceMode;
     use crate::routing::announce::defaults::ROAMING_ROUTE_EXPIRY_MILLIS;

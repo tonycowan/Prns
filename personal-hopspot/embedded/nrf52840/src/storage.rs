@@ -63,6 +63,9 @@ impl Nrf52840Storage {
     // 28 leaves the 68 KiB runtime stack on the boards that were already within
     // about 2 KiB of it (T096, T114, Wio Tracker). Each slot is a full link row.
     pub const LINK_SESSIONS: usize = 28;
+    // One slot per MeshTower BLE peer. A sixth slot does not fit the remaining
+    // runtime-stack reservation on this board.
+    const DEPARTED_INTERFACES: usize = 5;
     const TRANSPORTED_LINKS: usize = 4;
     const CHANNELS: usize = 1;
     const RESOURCE_ASSEMBLIES: usize = 1;
@@ -171,7 +174,7 @@ impl StorageLayout for Nrf52840Storage {
         { Self::BLACKHOLE_REASON_BYTES },
     >;
     type ReverseRoutes = FixedReverseRouteTable<4>;
-    type DepartedInterfaces = FixedDepartedInterfaceTable<4>;
+    type DepartedInterfaces = FixedDepartedInterfaceTable<{ Self::DEPARTED_INTERFACES }>;
     type PendingPathRequests = FixedPendingPathRequestTable<4>;
     type RecentPathRequests = FixedRecentPathRequestTable<4>;
     type SeenPathRequests = FixedSeenPathRequestTable<4>;

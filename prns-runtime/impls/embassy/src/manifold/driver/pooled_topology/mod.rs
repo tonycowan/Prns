@@ -104,6 +104,17 @@ pub enum InterfaceLifecycle<'a> {
     },
 }
 
+fn departure_for_removed_interface(id: InterfaceId) -> Departure {
+    if id
+        .kind()
+        .is_some_and(|kind| kind.supervisor_kind().is_some())
+    {
+        Departure::MayReturn
+    } else {
+        Departure::Forgotten
+    }
+}
+
 fn adopt_stored_mode(
     store: &impl InterfaceInspectionStore,
     mut descriptor: InterfaceDescriptor,
@@ -650,7 +661,7 @@ pub(crate) async fn run_pooled<
                 InterfaceLifecycle::Remove { id } => {
                     let now = host.now();
                     let departed_lane = egress.lane_for(id);
-                    engine.interface_departed(id, Departure::Forgotten, now);
+                    engine.interface_departed(id, departure_for_removed_interface(id), now);
                     let found = descriptors
                         .iter()
                         .position(|descriptor| descriptor.id == id);
