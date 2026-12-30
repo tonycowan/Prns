@@ -99,6 +99,35 @@ ignore = [
     # release exists. The advisory is the unmaintained CMake 4 break, which the
     # Windows package build avoids by compiling Opus without those intrinsics.
     "RUSTSEC-2026-0150",
+    # heapless 0.8.0 is the no-alloc container set of prns-core and its runtimes,
+    # and embassy-sync 0.6/0.7 (under esp-hal 1.1 and trouble-host 0.6) and
+    # usb-device 0.3 pin the same series. Every fix below is in heapless 0.9.4, a
+    # breaking upgrade those stacks do not accept. First-party code uses only Vec,
+    # String, Deque, and FnvIndexMap; dependencies use Vec, String, Deque,
+    # BinaryHeap, and LinearMap. Revisit when esp-hal and trouble-host move to
+    # heapless 0.9.
+    #
+    # SortedLinkedList is not used anywhere in these graphs.
+    "RUSTSEC-2026-0574",
+    "RUSTSEC-2026-0578",
+    # spsc queues are not used anywhere in these graphs.
+    "RUSTSEC-2026-0575",
+    # The only IndexMap is EmbassyInterfaceStore's, which never calls truncate.
+    "RUSTSEC-2026-0576",
+    # Needs a panicking Drop while unwinding. Bare-metal firmware halts on panic.
+    # On unwinding hosts, heapless containers hold data and key material with no
+    # destructor known to panic.
+    "RUSTSEC-2026-0577",
+    # Deque's TryFrom exists only from heapless 0.9.2, and embassy-sync 0.8 builds
+    # its deques with Deque::new().
+    "RUSTSEC-2026-0579",
+    # The heapless pools are not used anywhere in these graphs.
+    "RUSTSEC-2026-0580",
+    # Deque::make_contiguous is not called anywhere in these graphs.
+    "RUSTSEC-2026-0581",
+    # Needs a full map of u16::MAX elements. EmbassyInterfaceStore holds one entry
+    # per embedded interface, and firmware capacities stay in the tens.
+    "RUSTSEC-2026-0582",
 ]
 
 [bans]

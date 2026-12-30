@@ -27,6 +27,9 @@ dependencies, and checks advisories, licenses, sources, and bans with cargo-deny
 
 - RUSTSEC-2026-0204 is resolved by `crossbeam-epoch 0.9.20`.
 - RUSTSEC-2026-0194 and RUSTSEC-2026-0195 are resolved by `plist 1.10.0` and `quick-xml 0.41.0`.
+- RUSTSEC-2026-0620 is resolved in the ESP32 graph by `curve25519-dalek 5.1.1`.
+- RUSTSEC-2026-0574 through RUSTSEC-2026-0582 affect `heapless 0.8.0`, which `esp-hal 1.1` and
+  `trouble-host 0.6` pin below the fixed 0.9.4. `deny.toml` records why each one is accepted.
 - `dirs`/`option-ext`, `serialport`, and `tokio-serial` were removed from the engine/application
   graphs. The standalone hardware flasher and the Controller desktop crate intentionally carry
   exact-scoped `directories`/`option-ext` and `serialport` dependencies for user cache and direct

@@ -5003,69 +5003,6 @@
           "rand_core",
           "zeroize"
         ],
-        "esp32-c6": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-heltec": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-heltec-e290": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-heltec-r8": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-heltec-v3": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-heltec-wireless-stick-lite-v3": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-tbeam": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-xiao-esp32s3-plus": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
-        "esp32-s3-xiao-esp32s3-wio-sx1262": [
-          "alloc",
-          "digest",
-          "precomputed-tables",
-          "rand_core",
-          "zeroize"
-        ],
         "halow-appliance-manager": [
           "alloc",
           "digest",
@@ -5131,6 +5068,83 @@
         "tokens": 33
       },
       "version": "5.0.0"
+    },
+    {
+      "graphs": {
+        "esp32-c6": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-heltec": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-heltec-e290": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-heltec-r8": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-heltec-v3": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-heltec-wireless-stick-lite-v3": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-tbeam": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-wio-sx1262": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ]
+      },
+      "name": "curve25519-dalek",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "unsafe": {
+        "blocks": 31,
+        "externs": 0,
+        "functions": 2,
+        "impls": 0,
+        "tokens": 33
+      },
+      "version": "5.1.1"
     },
     {
       "graphs": {
@@ -24323,15 +24337,6 @@
         "desktop-macos": [],
         "desktop-windows": [],
         "engine": [],
-        "esp32-c6": [],
-        "esp32-s3-heltec": [],
-        "esp32-s3-heltec-e290": [],
-        "esp32-s3-heltec-r8": [],
-        "esp32-s3-heltec-v3": [],
-        "esp32-s3-heltec-wireless-stick-lite-v3": [],
-        "esp32-s3-tbeam": [],
-        "esp32-s3-xiao-esp32s3-plus": [],
-        "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -24350,6 +24355,29 @@
         "tokens": 46
       },
       "version": "0.2.17"
+    },
+    {
+      "graphs": {
+        "esp32-c6": [],
+        "esp32-s3-heltec": [],
+        "esp32-s3-heltec-e290": [],
+        "esp32-s3-heltec-r8": [],
+        "esp32-s3-heltec-v3": [],
+        "esp32-s3-heltec-wireless-stick-lite-v3": [],
+        "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
+        "esp32-s3-xiao-esp32s3-wio-sx1262": []
+      },
+      "name": "pin-project-lite",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "unsafe": {
+        "blocks": 44,
+        "externs": 0,
+        "functions": 2,
+        "impls": 2,
+        "tokens": 49
+      },
+      "version": "0.2.19"
     },
     {
       "graphs": {
