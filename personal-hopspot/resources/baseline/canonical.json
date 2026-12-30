@@ -23745,6 +23745,1673 @@
     {
       "schema_version": 9,
       "source": {
+        "kind": "working-tree",
+        "head": "01b3e1dc4e250043905c7dd076714ffbfa15872e",
+        "diff_fingerprint": "ed07eead9ead2145a314daead6b98f5357c56bef7a3375eeebfd7a5c54f1b0f8"
+      },
+      "target": {
+        "id": "xiao-esp32s3-plus",
+        "display_name": "Seeed XIAO ESP32-S3 Plus",
+        "memory_profile": "xiao-esp32s3-plus"
+      },
+      "architecture": {
+        "rust_target": "xtensa-esp32s3-none-elf",
+        "adapter": "xtensa-esp32s3-gnu-ld",
+        "linker_flavor": "gnu-ld",
+        "rustflags": [
+          "-C",
+          "link-arg=-Tlinkall.x",
+          "-C",
+          "force-frame-pointers",
+          "--cfg",
+          "sha2_backend_soft=\"compact\""
+        ]
+      },
+      "build": {
+        "fingerprint": "0f9ff3b1fb1e77ab24e6a3d049ce835bf87d53085ac32fd2654b0d6beb3333ee",
+        "firmware_version": "0.3.8",
+        "cargo_profile": "release",
+        "recipe_kind": "esp-sparse-image",
+        "manifest": "personal-hopspot/embedded/esp32/Cargo.toml",
+        "package": "hopspot-xiao-esp32s3-plus",
+        "binary": "hopspot-xiao-esp32s3-plus",
+        "features": [],
+        "requested": {
+          "lto": "configured"
+        },
+        "effective_release": {
+          "opt_level": "size",
+          "debug": "full",
+          "split_debuginfo": "toolchain-default",
+          "strip": "none",
+          "debug_assertions": false,
+          "overflow_checks": false,
+          "lto": "fat",
+          "panic": "unwind",
+          "incremental": false,
+          "codegen_units": 1,
+          "rpath": false
+        },
+        "package_overrides": [
+          {
+            "package": "esp-radio",
+            "settings": {
+              "opt_level": "three",
+              "debug": "full",
+              "split_debuginfo": "toolchain-default",
+              "strip": "none",
+              "debug_assertions": false,
+              "overflow_checks": false,
+              "incremental": false,
+              "codegen_units": 1
+            }
+          }
+        ],
+        "build_override": {
+          "opt_level": "zero",
+          "debug": "none",
+          "split_debuginfo": "toolchain-default",
+          "strip": "none",
+          "debug_assertions": false,
+          "overflow_checks": false,
+          "incremental": false,
+          "codegen_units": 256
+        }
+      },
+      "toolchain": {
+        "fingerprint": "83ed0de60fca12fba07a7148839a28baa3839d982f2f3640d0f5f9c6e7ee0f98",
+        "rustc_version": "rustc 1.95.0-nightly (95e5bda86 2026-04-15) (1.95.0.0)\nbinary: rustc\ncommit-hash: 95e5bda868c960c607597bc03ed9e8f0ad26226d\ncommit-date: 2026-04-15\nhost: aarch64-apple-darwin\nrelease: 1.95.0-nightly\nLLVM version: 21.1.3",
+        "cargo_version": "cargo 1.95.0-nightly (f2d3ce0bd 2026-03-21) (1.95.0.0)",
+        "linker_program": "xtensa-esp32s3-elf-gcc",
+        "linker_version": "xtensa-esp-elf-gcc (crosstool-NG esp-15.2.0_20250920) 15.2.0\nCopyright (C) 2025 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+      },
+      "memory_contract": {
+        "fingerprint": "6f59f770d12d94581acb0fa850aa7c82e97e98960ad777153089b0cb01b09cdc",
+        "address_spaces": [
+          {
+            "id": "internal-flash",
+            "kind": "internal-flash",
+            "geometry": {
+              "kind": "fixed",
+              "start": 0,
+              "end": 16777216
+            },
+            "linker_ranges": [
+              {
+                "start": 1006632960,
+                "end": 1040187392
+              },
+              {
+                "start": 1107296256,
+                "end": 1140850688
+              }
+            ],
+            "backing_store": "internal-flash",
+            "backing_offset": 0
+          },
+          {
+            "id": "instruction-ram",
+            "kind": "instruction-ram",
+            "geometry": {
+              "kind": "linker-defined"
+            },
+            "linker_ranges": [
+              {
+                "start": 1077346304,
+                "end": 1077936128
+              }
+            ],
+            "backing_store": "internal-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "data-ram",
+            "kind": "data-ram",
+            "geometry": {
+              "kind": "linker-defined"
+            },
+            "linker_ranges": [
+              {
+                "start": 1069547520,
+                "end": 1073741824
+              }
+            ],
+            "backing_store": "internal-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "reclaimed-ram",
+            "kind": "reclaimed-ram",
+            "geometry": {
+              "kind": "fixed-capacity",
+              "bytes": 57344
+            },
+            "linker_ranges": [],
+            "backing_store": "reclaimed-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "dcache-ram",
+            "kind": "data-cache-ram",
+            "geometry": {
+              "kind": "fixed",
+              "start": 1070530560,
+              "end": 1070563328
+            },
+            "linker_ranges": [],
+            "backing_store": "dcache-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "fast-retention-ram",
+            "kind": "retention-ram",
+            "geometry": {
+              "kind": "fixed",
+              "start": 1611653120,
+              "end": 1611661312
+            },
+            "linker_ranges": [
+              {
+                "start": 1611653120,
+                "end": 1611661312
+              }
+            ],
+            "backing_store": "fast-retention-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "slow-retention-ram",
+            "kind": "retention-ram",
+            "geometry": {
+              "kind": "fixed",
+              "start": 1342177280,
+              "end": 1342185472
+            },
+            "linker_ranges": [
+              {
+                "start": 1342177280,
+                "end": 1342185472
+              }
+            ],
+            "backing_store": "slow-retention-sram",
+            "backing_offset": 0
+          },
+          {
+            "id": "external-psram",
+            "kind": "external-psram",
+            "geometry": {
+              "kind": "fixed-capacity",
+              "bytes": 8388608
+            },
+            "linker_ranges": [],
+            "backing_store": "external-psram",
+            "backing_offset": 0
+          }
+        ],
+        "regions": [
+          {
+            "id": "bootloader",
+            "address_space": "internal-flash",
+            "start": 0,
+            "end": 32768,
+            "alignment": 4096,
+            "owner": "platform",
+            "retention": "immutable",
+            "role": "bootloader"
+          },
+          {
+            "id": "partition-table",
+            "address_space": "internal-flash",
+            "start": 32768,
+            "end": 36864,
+            "alignment": 4096,
+            "owner": "platform",
+            "retention": "immutable",
+            "role": "partition-table"
+          },
+          {
+            "id": "nvs",
+            "address_space": "internal-flash",
+            "start": 36864,
+            "end": 49152,
+            "alignment": 4096,
+            "owner": "platform",
+            "retention": "preserve-across-firmware-update",
+            "role": "platform-data"
+          },
+          {
+            "id": "ble_id",
+            "address_space": "internal-flash",
+            "start": 49152,
+            "end": 53248,
+            "alignment": 4096,
+            "owner": "device-identity",
+            "retention": "preserve-across-firmware-update",
+            "role": "ble-identity"
+          },
+          {
+            "id": "hopcfg",
+            "address_space": "internal-flash",
+            "start": 53248,
+            "end": 57344,
+            "alignment": 4096,
+            "owner": "provisioning",
+            "retention": "preserve-across-firmware-update",
+            "role": "provisioning"
+          },
+          {
+            "id": "node_id",
+            "address_space": "internal-flash",
+            "start": 57344,
+            "end": 61440,
+            "alignment": 4096,
+            "owner": "device-identity",
+            "retention": "preserve-across-firmware-update",
+            "role": "node-identity"
+          },
+          {
+            "id": "phy_init",
+            "address_space": "internal-flash",
+            "start": 61440,
+            "end": 65536,
+            "alignment": 4096,
+            "owner": "radio",
+            "retention": "preserve-across-firmware-update",
+            "role": "phy-initialization"
+          },
+          {
+            "id": "firmware",
+            "address_space": "internal-flash",
+            "start": 65536,
+            "end": 15192064,
+            "alignment": 4096,
+            "owner": "firmware-image",
+            "retention": "replace-with-firmware",
+            "role": "firmware-image"
+          },
+          {
+            "id": "remote_ctl_id",
+            "address_space": "internal-flash",
+            "start": 15192064,
+            "end": 15196160,
+            "alignment": 4096,
+            "owner": "device-identity",
+            "retention": "preserve-across-firmware-update",
+            "role": "remote-control-identity"
+          },
+          {
+            "id": "radio_cfg",
+            "address_space": "internal-flash",
+            "start": 15196160,
+            "end": 15204352,
+            "alignment": 4096,
+            "owner": "radio",
+            "retention": "preserve-across-firmware-update",
+            "role": "radio-profile"
+          },
+          {
+            "id": "journal",
+            "address_space": "internal-flash",
+            "start": 15204352,
+            "end": 16769024,
+            "alignment": 4096,
+            "owner": "learned-state",
+            "retention": "preserve-across-firmware-update",
+            "role": "journal"
+          },
+          {
+            "id": "wifi_cfg",
+            "address_space": "internal-flash",
+            "start": 16769024,
+            "end": 16777216,
+            "alignment": 4096,
+            "owner": "provisioning",
+            "retention": "preserve-across-firmware-update",
+            "role": "wifi-configuration"
+          }
+        ],
+        "firmware_owned_region": "firmware",
+        "transport_envelope": {
+          "address_space": "internal-flash",
+          "start": 65536,
+          "end": 15192064,
+          "compatibility": "exact-firmware-region"
+        },
+        "runtime_reservations": [
+          {
+            "id": "core1-stack",
+            "address_space": "data-ram",
+            "bytes": 73728,
+            "accounting": {
+              "kind": "dedicated",
+              "charge": "included-in-static-image"
+            }
+          },
+          {
+            "id": "reclaimed-heap",
+            "address_space": "reclaimed-ram",
+            "bytes": 57344,
+            "accounting": {
+              "kind": "shared-pool",
+              "pool": "reclaimed-heap",
+              "charge": "included-in-static-image"
+            }
+          },
+          {
+            "id": "radio-internal-heap",
+            "address_space": "data-ram",
+            "bytes": 53248,
+            "accounting": {
+              "kind": "shared-pool",
+              "pool": "radio-internal-heap",
+              "charge": "included-in-static-image"
+            }
+          },
+          {
+            "id": "dcache-heap",
+            "address_space": "dcache-ram",
+            "bytes": 32768,
+            "accounting": {
+              "kind": "shared-pool",
+              "pool": "dcache-heap",
+              "charge": "additional-to-static"
+            }
+          }
+        ]
+      },
+      "status": {
+        "kind": "success"
+      },
+      "firmware_flash": {
+        "kind": "complete",
+        "value": {
+          "region": "firmware",
+          "start": 65536,
+          "end": 15192064,
+          "image_bytes": 2126176,
+          "headroom_bytes": 13000352
+        }
+      },
+      "static_ram": {
+        "kind": "complete",
+        "value": [
+          {
+            "backing_store": "internal-sram",
+            "address_spaces": [
+              "instruction-ram",
+              "data-ram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 358144,
+              "headroom_bytes": 66628
+            },
+            "static_section_bytes": 291468,
+            "linker_padding_bytes": 48,
+            "additional_reservation_bytes": 0,
+            "included_reservation_bytes": 126976,
+            "external_reservation_bytes": 0
+          },
+          {
+            "backing_store": "reclaimed-sram",
+            "address_spaces": [
+              "reclaimed-ram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 57344,
+              "headroom_bytes": 0
+            },
+            "static_section_bytes": 57344,
+            "linker_padding_bytes": 0,
+            "additional_reservation_bytes": 0,
+            "included_reservation_bytes": 57344,
+            "external_reservation_bytes": 0
+          },
+          {
+            "backing_store": "dcache-sram",
+            "address_spaces": [
+              "dcache-ram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 32768,
+              "headroom_bytes": 0
+            },
+            "static_section_bytes": 0,
+            "linker_padding_bytes": 0,
+            "additional_reservation_bytes": 32768,
+            "included_reservation_bytes": 0,
+            "external_reservation_bytes": 0
+          },
+          {
+            "backing_store": "fast-retention-sram",
+            "address_spaces": [
+              "fast-retention-ram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 8192,
+              "headroom_bytes": 8184
+            },
+            "static_section_bytes": 8,
+            "linker_padding_bytes": 0,
+            "additional_reservation_bytes": 0,
+            "included_reservation_bytes": 0,
+            "external_reservation_bytes": 0
+          },
+          {
+            "backing_store": "slow-retention-sram",
+            "address_spaces": [
+              "slow-retention-ram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 8192,
+              "headroom_bytes": 8192
+            },
+            "static_section_bytes": 0,
+            "linker_padding_bytes": 0,
+            "additional_reservation_bytes": 0,
+            "included_reservation_bytes": 0,
+            "external_reservation_bytes": 0
+          },
+          {
+            "backing_store": "external-psram",
+            "address_spaces": [
+              "external-psram"
+            ],
+            "capacity": {
+              "kind": "known",
+              "bytes": 8388608,
+              "headroom_bytes": 8388608
+            },
+            "static_section_bytes": 0,
+            "linker_padding_bytes": 0,
+            "additional_reservation_bytes": 0,
+            "included_reservation_bytes": 0,
+            "external_reservation_bytes": 0
+          }
+        ]
+      },
+      "artifacts": {
+        "kind": "complete",
+        "value": [
+          {
+            "path": "firmware/hopspot/xiao-esp32s3-plus/0.3.8/bootloader.bin",
+            "bytes": 21056,
+            "fingerprint": "8a516bf82000501f129eb8bf7cd04ec6a33edb09487890beefe90989d806990d"
+          },
+          {
+            "path": "firmware/hopspot/xiao-esp32s3-plus/0.3.8/partition-table.bin",
+            "bytes": 3072,
+            "fingerprint": "3eb78748bd5c07db51c4b747a52fe14dc3be38a7ca1834b94dcf917dc9020d65"
+          },
+          {
+            "path": "firmware/hopspot/xiao-esp32s3-plus/0.3.8/application.bin",
+            "bytes": 2126176,
+            "fingerprint": "901a4c66d2016d9021d91916ef939e0a5c17a9bf0f25217b2b96411ff0378321"
+          }
+        ]
+      },
+      "analysis": {
+        "linker_map_bytes": 10825556,
+        "allocated_sections": {
+          "kind": "complete",
+          "value": [
+            {
+              "name": ".rwtext",
+              "kind": "code",
+              "run_address": 1077380096,
+              "run_end": 1077393744,
+              "run_bytes": 13648,
+              "load_bytes": 13648,
+              "alignment": 4
+            },
+            {
+              "name": ".rwtext.wifi",
+              "kind": "code",
+              "run_address": 1077393744,
+              "run_end": 1077443288,
+              "run_bytes": 49544,
+              "load_bytes": 49544,
+              "alignment": 4
+            },
+            {
+              "name": ".rwdata_dummy",
+              "kind": "zero-fill",
+              "run_address": 1070104576,
+              "run_end": 1070168792,
+              "run_bytes": 64216,
+              "load_bytes": 0,
+              "alignment": 4
+            },
+            {
+              "name": ".data",
+              "kind": "initialized-data",
+              "run_address": 1070168792,
+              "run_end": 1070201324,
+              "run_bytes": 32532,
+              "load_bytes": 32532,
+              "alignment": 8
+            },
+            {
+              "name": ".data.wifi",
+              "kind": "initialized-data",
+              "run_address": 1070201324,
+              "run_end": 1070202320,
+              "run_bytes": 996,
+              "load_bytes": 996,
+              "alignment": 4
+            },
+            {
+              "name": ".bss",
+              "kind": "zero-fill",
+              "run_address": 1070202368,
+              "run_end": 1070396092,
+              "run_bytes": 193724,
+              "load_bytes": 0,
+              "alignment": 64
+            },
+            {
+              "name": ".flash.appdesc",
+              "kind": "read-only-data",
+              "run_address": 1006632992,
+              "run_end": 1006633248,
+              "run_bytes": 256,
+              "load_bytes": 256,
+              "alignment": 4
+            },
+            {
+              "name": ".rodata",
+              "kind": "read-only-data",
+              "run_address": 1006633248,
+              "run_end": 1006862180,
+              "run_bytes": 228932,
+              "load_bytes": 228932,
+              "alignment": 16
+            },
+            {
+              "name": ".rodata.wifi",
+              "kind": "read-only-data",
+              "run_address": 1006862180,
+              "run_end": 1006892076,
+              "run_bytes": 29896,
+              "load_bytes": 29896,
+              "alignment": 4
+            },
+            {
+              "name": ".vectors",
+              "kind": "code",
+              "run_address": 1077379072,
+              "run_end": 1077380096,
+              "run_bytes": 1024,
+              "load_bytes": 1024,
+              "alignment": 4
+            },
+            {
+              "name": ".rotext_dummy",
+              "kind": "zero-fill",
+              "run_address": 1107296288,
+              "run_end": 1107558432,
+              "run_bytes": 262144,
+              "load_bytes": 0,
+              "alignment": 1
+            },
+            {
+              "name": ".text",
+              "kind": "code",
+              "run_address": 1107558432,
+              "run_end": 1109327665,
+              "run_bytes": 1769233,
+              "load_bytes": 1769233,
+              "alignment": 4
+            },
+            {
+              "name": ".init",
+              "kind": "code",
+              "run_address": 1109327668,
+              "run_end": 1109327671,
+              "run_bytes": 3,
+              "load_bytes": 3,
+              "alignment": 4
+            },
+            {
+              "name": ".fini",
+              "kind": "code",
+              "run_address": 1109327672,
+              "run_end": 1109327675,
+              "run_bytes": 3,
+              "load_bytes": 3,
+              "alignment": 4
+            },
+            {
+              "name": ".rtc_fast.persistent",
+              "kind": "zero-fill",
+              "run_address": 1611653120,
+              "run_end": 1611653128,
+              "run_bytes": 8,
+              "load_bytes": 0,
+              "alignment": 4
+            },
+            {
+              "name": ".stack",
+              "kind": "zero-fill",
+              "run_address": 1070396092,
+              "run_end": 1070462720,
+              "run_bytes": 66628,
+              "load_bytes": 0,
+              "alignment": 4
+            },
+            {
+              "name": ".dram2_uninit",
+              "kind": "zero-fill",
+              "run_address": 1070462720,
+              "run_end": 1070520064,
+              "run_bytes": 57344,
+              "load_bytes": 0,
+              "alignment": 4
+            }
+          ]
+        },
+        "flash_attribution": {
+          "kind": "complete",
+          "value": {
+            "crates": {
+              "coverage": {
+                "analyzed_bytes": 2126067,
+                "attributed_bytes": 1472160,
+                "unclassified_bytes": 653907
+              },
+              "largest": [
+                {
+                  "name": "prns_core",
+                  "bytes": 386135
+                },
+                {
+                  "name": "embassy_futures",
+                  "bytes": 155867
+                },
+                {
+                  "name": "personal_hopspot_esp32",
+                  "bytes": 155641
+                },
+                {
+                  "name": "prns_runtime_embassy",
+                  "bytes": 112079
+                },
+                {
+                  "name": "prns_interfaces_embassy",
+                  "bytes": 98505
+                },
+                {
+                  "name": "prns_runtime",
+                  "bytes": 82076
+                },
+                {
+                  "name": "smoltcp",
+                  "bytes": 77709
+                },
+                {
+                  "name": "core",
+                  "bytes": 75382
+                },
+                {
+                  "name": "embassy_executor",
+                  "bytes": 66361
+                },
+                {
+                  "name": "curve25519_dalek",
+                  "bytes": 62280
+                },
+                {
+                  "name": "trouble_host",
+                  "bytes": 55545
+                },
+                {
+                  "name": "esp_radio",
+                  "bytes": 24518
+                },
+                {
+                  "name": "personal_hopspot_core",
+                  "bytes": 19237
+                },
+                {
+                  "name": "embassy_sync",
+                  "bytes": 17745
+                },
+                {
+                  "name": "esp_hal",
+                  "bytes": 13058
+                },
+                {
+                  "name": "aes",
+                  "bytes": 11619
+                },
+                {
+                  "name": "embassy_net",
+                  "bytes": 6865
+                },
+                {
+                  "name": "esp_rtos",
+                  "bytes": 6856
+                },
+                {
+                  "name": "esp_sync",
+                  "bytes": 6527
+                },
+                {
+                  "name": "heapless",
+                  "bytes": 5329
+                },
+                {
+                  "name": "bt_hci",
+                  "bytes": 3247
+                },
+                {
+                  "name": "esp_radio_rtos_driver",
+                  "bytes": 3144
+                },
+                {
+                  "name": "sha2",
+                  "bytes": 2819
+                },
+                {
+                  "name": "hkdf",
+                  "bytes": 2727
+                },
+                {
+                  "name": "alloc",
+                  "bytes": 2685
+                }
+              ]
+            },
+            "symbols": {
+              "coverage": {
+                "analyzed_bytes": 2126067,
+                "attributed_bytes": 1472743,
+                "unclassified_bytes": 653324
+              },
+              "largest": [
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_command_into_with_timing::<prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::P…s_runtime_embassy::runtime::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#4}>::{closure#0}> [sha256:d2b449b05715]",
+                  "bytes": 74081
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}",
+                  "bytes": 47572
+                },
+                {
+                  "name": "<prns_interfaces_embassy::wifi_auto::AutoWifi<24>>::run::<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 1196, 5, 8>::{closure#0}",
+                  "bytes": 47494
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::runtime::request_runner::run_router<personal_hopspot_core::remote_control_executor::HopspotCommandHandle<1>, prns_runtime::runtime::remote_control::RemoteControlNodeControls<prns_runtime::runtime::remote_control::RemoteControlSupportedHost<personal_hopspot_core::r…node_pages::NodePageRoutes, embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 8, 4, 0, 0, 4, 403>::{closure#0}>>::poll [sha256:8237cb1bce5d]",
+                  "bytes": 47096
+                },
+                {
+                  "name": "prns_runtime_embassy::manifold::driver::inline_work::fulfill_owed_work_inline::<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>, prns_runtime_embassy::manifold::driver::host::EmbassyHost<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, personal_hopspot_esp32:…::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>::{closure#0}::{closure#0}>::{closure#0}::{closure#0}>::{closure#0}> [sha256:3d7eeb05d293]",
+                  "bytes": 46419
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>, prns_runtime_embassy::manifold::driver::host::EmbassyHost<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, p…SnapshotKeys, fn(prns_runtime_embassy::runtime::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}>>::poll [sha256:7eeb6a6a7493]",
+                  "bytes": 43939
+                },
+                {
+                  "name": "prns_runtime::manifold::wake_schedule::fire_due_reason::<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>, prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4…otKeys, fn(prns_runtime_embassy::runtime::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#8}> [sha256:1909220291c4]",
+                  "bytes": 38068
+                },
+                {
+                  "name": "curve25519_dalek::backend::serial::u32::constants::ED25519_BASEPOINT_TABLE_INNER_DOC_HIDDEN",
+                  "bytes": 30720
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_classified_into_report_with_request_diagnostics::<true, prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<perso…otKeys, fn(prns_runtime_embassy::runtime::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#2}> [sha256:18b8e1dc8998]",
+                  "bytes": 28947
+                },
+                {
+                  "name": "prns_runtime::runtime::node::assembly::assemble_node_in_place::<[prns_runtime::runtime::node::recipe::PreConfiguredDestination; 4], personal_hopspot_core::remote_control_executor::HopspotCommandHandle<1>, personal_hopspot_core::node_pages::NodePageRoutes, for<'a, 'b> fn(prns_runtime::runtime::event::PrnsEvent<'a>, &'b …ot_core::remote_control_executor::HopspotCommandHandle<1>>, prns_runtime::runtime::remote_control::NoRemoteControlHostControls>> [sha256:e1529ab155ce]",
+                  "bytes": 26524
+                },
+                {
+                  "name": "<embassy_futures::select::Select<core::future::poll_fn::PollFn<<embassy_sync::signal::Signal<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, ()>>::wait::{closure#0}>, prns_interfaces_embassy::bluetooth_auto::trouble::sessions::serve_central<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::CooperativeTransport<esp_radio::ble::controller::BleConnector>>::{closure#0}> as core::future::future::Future>::poll",
+                  "bytes": 23240
+                },
+                {
+                  "name": "<smoltcp::iface::interface::Interface>::poll::<embassy_net::driver_util::DriverAdapter<esp_radio::wifi::Interface>>",
+                  "bytes": 23140
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<<prns_interfaces_embassy::bluetooth_auto::runtime::BluetoothAuto<prns_interfaces_embassy::bluetooth_auto::trouble::backend::EmbeddedBleBackend, 4>>::run<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 500, 5, 8>::{closure#0}>>::poll",
+                  "bytes": 20379
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_link_addressed",
+                  "bytes": 18406
+                },
+                {
+                  "name": "<core::pin::Pin<allocator_api2::boxed::Box<<prns_interfaces_embassy::tcp::TcpClient as prns_runtime::manifold::interface_seam::Interface>::run<prns_runtime_embassy::manifold::driver::interface_seam::EmbassyInterfaceSeam<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, personal_hopspot_esp32::s3::entropy::S3EntropySource, 5, 1536>>::{closure#0}, personal_hopspot_esp32::storage::PsramAlloc>> as core::future::future::Future>::poll",
+                  "bytes": 18216
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}::{closure#19}",
+                  "bytes": 16652
+                },
+                {
+                  "name": "<embassy_futures::join::Join<prns_interfaces_embassy::bluetooth_auto::trouble::tasks::acceptor<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::CooperativeTransport<esp_radio::ble::controller::BleConnector>>::{closure#0}, prns_interfaces_embassy::bluetooth_auto::trouble::tasks::dialer<prns_interfaces_emb…_transport::CooperativeTransport<esp_radio::ble::controller::BleConnector>>::{closure#0}> as core::future::future::Future>::poll [sha256:f251237d995e]",
+                  "bytes": 15953
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::remote_control::execute::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}",
+                  "bytes": 13827
+                },
+                {
+                  "name": "<core::pin::Pin<&mut <trouble_host::host::RxRunner<bt_hci::controller::ExternalController<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::CooperativeTransport<esp_radio::ble::controller::BleConnector>, 20>, trouble_host::packet_pool::StaticPacketPool<embassy_sync::blocking_mutex::raw::CriticalSectionRaw…dler<prns_interfaces_embassy::bluetooth_auto::trouble::backend::ScanFunnel>::{closure#0}> as core::future::future::Future>::poll [sha256:c155b07a7d25]",
+                  "bytes": 13134
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_classified_with_mode",
+                  "bytes": 12850
+                },
+                {
+                  "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::station::__wifi_connect_task_task::__wifi_connect_task_task_inner_function::{closure#0}>>::poll",
+                  "bytes": 12796
+                },
+                {
+                  "name": "personal_hopspot_esp32::bluetooth_auto::serve_owned_slot::{closure#0}",
+                  "bytes": 12542
+                },
+                {
+                  "name": "personal_hopspot_esp32::bluetooth_auto::run::{closure#0}",
+                  "bytes": 11703
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::firmware::manifold_run::{closure#0}",
+                  "bytes": 11693
+                },
+                {
+                  "name": "<trouble_host::host::ControlRunner<bt_hci::controller::ExternalController<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::CooperativeTransport<esp_radio::ble::controller::BleConnector>, 20>, trouble_host::packet_pool::StaticPacketPool<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 512, 8>>>::run::{closure#0}",
+                  "bytes": 11599
+                }
+              ]
+            }
+          }
+        },
+        "executable": {
+          "kind": "complete",
+          "value": {
+            "rust_target": "xtensa-esp32s3-none-elf",
+            "architecture": "xtensa-esp32s3",
+            "byte_order": "little",
+            "entry_point": 1077381192,
+            "load_segments": [
+              {
+                "file_offset": 4128,
+                "run_address": 1006632992,
+                "run_end": 1006892076,
+                "load_address": 1006632992,
+                "load_end": 1006892076,
+                "file_bytes": 259084,
+                "memory_bytes": 259084,
+                "alignment": 4096,
+                "permissions": [
+                  "read"
+                ]
+              },
+              {
+                "file_offset": 4096,
+                "run_address": 1611653120,
+                "run_end": 1611653128,
+                "load_address": 1006892076,
+                "load_end": 1006892084,
+                "file_bytes": 0,
+                "memory_bytes": 8,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "write"
+                ]
+              },
+              {
+                "file_offset": 266240,
+                "run_address": 1070104576,
+                "run_end": 1070462720,
+                "load_address": 1070104576,
+                "load_end": 1070462720,
+                "file_bytes": 97744,
+                "memory_bytes": 358144,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "write"
+                ]
+              },
+              {
+                "file_offset": 1792,
+                "run_address": 1070462720,
+                "run_end": 1070520064,
+                "load_address": 1070462720,
+                "load_end": 1070520064,
+                "file_bytes": 0,
+                "memory_bytes": 57344,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "write"
+                ]
+              },
+              {
+                "file_offset": 364544,
+                "run_address": 1077379072,
+                "run_end": 1077380096,
+                "load_address": 1077379072,
+                "load_end": 1077380096,
+                "file_bytes": 1024,
+                "memory_bytes": 1024,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "execute"
+                ]
+              },
+              {
+                "file_offset": 365568,
+                "run_address": 1077380096,
+                "run_end": 1077443288,
+                "load_address": 1077380096,
+                "load_end": 1077443288,
+                "file_bytes": 63192,
+                "memory_bytes": 63192,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "execute"
+                ]
+              },
+              {
+                "file_offset": 430112,
+                "run_address": 1107296288,
+                "run_end": 1109327675,
+                "load_address": 1107296288,
+                "load_end": 1109327675,
+                "file_bytes": 2031387,
+                "memory_bytes": 2031387,
+                "alignment": 4096,
+                "permissions": [
+                  "read",
+                  "write",
+                  "execute"
+                ]
+              }
+            ],
+            "executable_sections": [
+              {
+                "name": ".rwtext",
+                "address": 1077380096,
+                "end": 1077393744,
+                "bytes": 13648,
+                "alignment": 4,
+                "fingerprint": "c9ee4cf3857151874e6959045feadcb881e5299e8966e1cb17b6a7a2cfc90e88"
+              },
+              {
+                "name": ".rwtext.wifi",
+                "address": 1077393744,
+                "end": 1077443288,
+                "bytes": 49544,
+                "alignment": 4,
+                "fingerprint": "14620180579784cab5efa82ed00ced845b78cd347d7e0d2dc83d6fd7fa03a343"
+              },
+              {
+                "name": ".vectors",
+                "address": 1077379072,
+                "end": 1077380096,
+                "bytes": 1024,
+                "alignment": 4,
+                "fingerprint": "518fe95243c663f047ce55dee67d6091bccce7227088f9cb7e977efc34d8f916"
+              },
+              {
+                "name": ".text",
+                "address": 1107558432,
+                "end": 1109327665,
+                "bytes": 1769233,
+                "alignment": 4,
+                "fingerprint": "74391ad8ffce1042659395a26249d36d0b3607b2639f5280f86cdf6a9d26c1c1"
+              },
+              {
+                "name": ".init",
+                "address": 1109327668,
+                "end": 1109327671,
+                "bytes": 3,
+                "alignment": 4,
+                "fingerprint": "4e7f0cd66a52ba76bccf3b9c39f607a1f05612573fd8e967fcc45d7870ec043f"
+              },
+              {
+                "name": ".fini",
+                "address": 1109327672,
+                "end": 1109327675,
+                "bytes": 3,
+                "alignment": 4,
+                "fingerprint": "4e7f0cd66a52ba76bccf3b9c39f607a1f05612573fd8e967fcc45d7870ec043f"
+              }
+            ],
+            "startup": {
+              "entry_section": ".rwtext",
+              "entry_symbol": "Reset",
+              "anchors": [
+                {
+                  "role": "entry-point",
+                  "address": 1077381192,
+                  "section": ".rwtext"
+                },
+                {
+                  "role": "exception-vectors",
+                  "address": 1077379072,
+                  "section": ".vectors"
+                }
+              ]
+            },
+            "functions": {
+              "normalization": "linked-function-body-sha256-v1",
+              "boundary_count": 5048,
+              "boundaries_fingerprint": "46334c6fca012b10f14126fc06034290dc44c0502f42ed4be02bca7d770db6cc",
+              "boundaries_artifact": {
+                "path": "work/xiao-esp32s3-plus/function-boundaries.json",
+                "bytes": 1343674,
+                "fingerprint": "2dbb1a66f798011fd8b2ed0d66186b30e25219b2964fc96203d9a5f701fe557d"
+              },
+              "classified_bytes": 1729523,
+              "unclassified_bytes": 103932,
+              "largest": [
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_command_into_…::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#4}>::{closure#0}> [sha256:d2b449b05715]",
+                  "address": 1107993644,
+                  "end": 1108066485,
+                  "bytes": 72841,
+                  "fingerprint": "1ae0b74c7a1eee0e4ff21452b492ae126dc1b419e50f5469d00ecc2c3661f128"
+                },
+                {
+                  "name": "prns_runtime_embassy::manifold::driver::inline_work::fulfill_owed_work_inline::<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::Psr…ostic), 64>>::{closure#0}::{closure#0}>::{closure#0}::{closure#0}>::{closure#0}> [sha256:3d7eeb05d293]",
+                  "address": 1107920240,
+                  "end": 1107966215,
+                  "bytes": 45975,
+                  "fingerprint": "be24aac8918ffb3b91b93d062ed2c8f9e1cc1eb7a71ab6f7eda74b0423679b14"
+                },
+                {
+                  "name": "<prns_interfaces_embassy::wifi_auto::AutoWifi<24>>::run::<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 1196, 5, 8>::{closure#0}",
+                  "address": 1108732252,
+                  "end": 1108777502,
+                  "bytes": 45250,
+                  "fingerprint": "b75c907c536bec2eb2195780bdb89b52c4ba4a023d6937ad6e8b6d90c1465535"
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::runtime::request_runner::run_router<personal_hopspot_core::remote_control_executor::HopspotCommandHandle…ng_mutex::raw::CriticalSectionRawMutex, 8, 4, 0, 0, 4, 403>::{closure#0}>>::poll [sha256:8237cb1bce5d]",
+                  "address": 1107769028,
+                  "end": 1107814032,
+                  "bytes": 45004,
+                  "fingerprint": "4031936ad84e8c1cbf71c4147e397a8bdc452c44f70b0bd02e315fd131964cc3"
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}",
+                  "address": 1108623216,
+                  "end": 1108667772,
+                  "bytes": 44556,
+                  "fingerprint": "f99edec1e1c34ea089478128fc1317b48f93a6fab7f0fac9b029c49376ce3bcf"
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopsp…embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}>>::poll [sha256:7eeb6a6a7493]",
+                  "address": 1107727292,
+                  "end": 1107769027,
+                  "bytes": 41735,
+                  "fingerprint": "c880258e654fb7b41adc8dda355b1daca131145d26604c8b96c028f91443d96d"
+                },
+                {
+                  "name": "prns_runtime::manifold::wake_schedule::fire_due_reason::<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>, prns…ed_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#8}> [sha256:1909220291c4]",
+                  "address": 1107855304,
+                  "end": 1107892052,
+                  "bytes": 36748,
+                  "fingerprint": "d20e43061207023139567b10776b4c19a062b8b1b6cfdf58b0277759edd40003"
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_classified_in…ed_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#2}> [sha256:18b8e1dc8998]",
+                  "address": 1107892052,
+                  "end": 1107920238,
+                  "bytes": 28186,
+                  "fingerprint": "92c085649d12933aac1aa1693bf950d8148f9f1686bca9a269aba2971d6a3d04"
+                },
+                {
+                  "name": "prns_runtime::runtime::node::assembly::assemble_node_in_place::<[prns_runtime::runtime::node::recipe::PreConfiguredDestination; 4], personal_hopspot_core::remot…Handle<1>>, prns_runtime::runtime::remote_control::NoRemoteControlHostControls>> [sha256:e1529ab155ce]",
+                  "address": 1108255852,
+                  "end": 1108281187,
+                  "bytes": 25335,
+                  "fingerprint": "0300de24d0ab3642dc29604ee5879db3c0114f01d831b9c1441e1aa3b01b09fd"
+                },
+                {
+                  "name": "<smoltcp::iface::interface::Interface>::poll::<embassy_net::driver_util::DriverAdapter<esp_radio::wifi::Interface>>",
+                  "address": 1108306916,
+                  "end": 1108329428,
+                  "bytes": 22512,
+                  "fingerprint": "6172176292c6c659b1da4f6fffa220d4f5aa767b4b60d4de3fdca1cff52dc8e1"
+                },
+                {
+                  "name": "<embassy_futures::select::Select<core::future::poll_fn::PollFn<<embassy_sync::signal::Signal<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, ()>>::w…:controller::BleConnector>>::{closure#0}> as core::future::future::Future>::poll [sha256:612d63326fca]",
+                  "address": 1108575540,
+                  "end": 1108597696,
+                  "bytes": 22156,
+                  "fingerprint": "8125102de888e8bcb497580219e868106dc3890e70cc7b6909fc0432cbb633b1"
+                },
+                {
+                  "name": "<embassy_futures::join::MaybeDone<<prns_interfaces_embassy::bluetooth_auto::runtime::BluetoothAuto<prns_interfaces_embassy::bluetooth_auto::trouble::backend::Em…c::blocking_mutex::raw::CriticalSectionRawMutex, 500, 5, 8>::{closure#0}>>::poll [sha256:e3da0adebfe5]",
+                  "address": 1108457672,
+                  "end": 1108476479,
+                  "bytes": 18807,
+                  "fingerprint": "6bfd8763185fa6e418a94a12caad4b66476cda60fa9a8c649d5f6ae572c1151f"
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_link_addressed",
+                  "address": 1108199040,
+                  "end": 1108216950,
+                  "bytes": 17910,
+                  "fingerprint": "76bd2231c04c7b30c8dbcdd6d9b05a1d08be5d006855a51ac1d3c866317c3e97"
+                },
+                {
+                  "name": "<core::pin::Pin<allocator_api2::boxed::Box<<prns_interfaces_embassy::tcp::TcpClient as prns_runtime::manifold::interface_seam::Interface>::run<prns_runtime_emba…onal_hopspot_esp32::storage::PsramAlloc>> as core::future::future::Future>::poll [sha256:eab79c37d4fc]",
+                  "address": 1108369688,
+                  "end": 1108386692,
+                  "bytes": 17004,
+                  "fingerprint": "a467dfee8475cc8ca4f9049816d701ae4a3a706c6fe140758a49e8446f923d41"
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}::{closure#19}",
+                  "address": 1108694188,
+                  "end": 1108709382,
+                  "bytes": 15194,
+                  "fingerprint": "9b9f12617e4c6c7055ffa4c9ac019347cf063e678a2636de6e0517358cae3b62"
+                },
+                {
+                  "name": "<embassy_futures::join::Join<prns_interfaces_embassy::bluetooth_auto::trouble::tasks::acceptor<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::C…:controller::BleConnector>>::{closure#0}> as core::future::future::Future>::poll [sha256:f251237d995e]",
+                  "address": 1108492356,
+                  "end": 1108507301,
+                  "bytes": 14945,
+                  "fingerprint": "b914054f8347d2491d84c2cc87f60278affa634ff7c12504c5a8f76c002622d4"
+                },
+                {
+                  "name": "personal_hopspot_esp32::s3::remote_control::execute::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}",
+                  "address": 1108709384,
+                  "end": 1108722483,
+                  "bytes": 13099,
+                  "fingerprint": "adcd42b0f7676a94c8497c6744d05fa667cfb3dcb465de9a7159d7b30a3e8663"
+                },
+                {
+                  "name": "<core::pin::Pin<&mut <trouble_host::host::RxRunner<bt_hci::controller::ExternalController<prns_interfaces_embassy::bluetooth_auto::cooperative_transport::Cooper…ouble::backend::ScanFunnel>::{closure#0}> as core::future::future::Future>::poll [sha256:c155b07a7d25]",
+                  "address": 1108514720,
+                  "end": 1108527178,
+                  "bytes": 12458,
+                  "fingerprint": "53da369cc90cefa5ed5381e7d3d28c8674a03d74459304452b1ca8f4a0e8a9ba"
+                },
+                {
+                  "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_classified_with_mode",
+                  "address": 1108141624,
+                  "end": 1108154070,
+                  "bytes": 12446,
+                  "fingerprint": "ba1b00394b188c79e43f9b592a9d27eaee36a6528d0b14201c2c3a7691ebed6f"
+                },
+                {
+                  "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::station::__wifi_connect_task_task::__wifi_connect_task_task_inner_function::{closure#0}>>::poll",
+                  "address": 1108413488,
+                  "end": 1108425664,
+                  "bytes": 12176,
+                  "fingerprint": "9ba10d3014a8954c89b5dd64fcf1e412acb578b9d2b780e3c0bd8b150b3f62fb"
+                }
+              ]
+            },
+            "disassembly": {
+              "adapter": "xtensa-esp32s3",
+              "flavor": "gnu-objdump",
+              "program": "xtensa-esp32s3-elf-objdump",
+              "version": "the GNU General Public License version 3 or (at your option) any later version.",
+              "executable_bytes": 1833455,
+              "decoded_bytes": 1809564,
+              "undecoded_bytes": 23891,
+              "instruction_count": 692609
+            },
+            "stack": {
+              "kind": "partial",
+              "value": {
+                "frame_source": "dwarf-debug-frame",
+                "source_bytes": 96160,
+                "frame_count": 3197,
+                "functions_without_frames": 1847,
+                "largest_frames": [
+                  {
+                    "name": "<esp_hal::system::multi_core::CpuControl>::start_core1_run::<esp_rtos::start_second_core_with_stack_guard_offset<73728, personal_hopspot_esp32::s3::firmware::ru…ao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}::{closure#10}>::{closure#0}> [sha256:a0bfd59ff852]",
+                    "address": 1107702820,
+                    "bytes": 20496
+                  },
+                  {
+                    "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}",
+                    "address": 1108623216,
+                    "bytes": 20160
+                  },
+                  {
+                    "name": "personal_hopspot_esp32::bluetooth_auto::run::{closure#0}",
+                    "address": 1108670372,
+                    "bytes": 19248
+                  },
+                  {
+                    "name": "prns_runtime_embassy::manifold::driver::inline_work::fulfill_owed_work_inline::<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::Psr…ostic), 64>>::{closure#0}::{closure#0}>::{closure#0}::{closure#0}>::{closure#0}> [sha256:3d7eeb05d293]",
+                    "address": 1107920240,
+                    "bytes": 17344
+                  },
+                  {
+                    "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_classified_in…ed_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#2}> [sha256:18b8e1dc8998]",
+                    "address": 1107892052,
+                    "bytes": 13760
+                  },
+                  {
+                    "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::manifold::driver::pooled_topology::run_pooled<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopsp…embedded_persistence::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}>>::poll [sha256:7eeb6a6a7493]",
+                    "address": 1107727292,
+                    "bytes": 13056
+                  },
+                  {
+                    "name": "<prns_runtime_embassy::runtime::node_facade::node_lifecycle::PrnsNode<personal_hopspot_core::remote_control_executor::HopspotCommandHandle<1>, personal_hopspot_…ime_embassy::runtime::embedded_persistence::EmbeddedPersistenceDiagnostic), 64>> [sha256:0454b3c2c0d2]",
+                    "address": 1107703408,
+                    "bytes": 11744
+                  },
+                  {
+                    "name": "<prns_core::engine::state::EngineState<prns_core::storage::impls::esp32s3::Esp32S3<personal_hopspot_esp32::storage::PsramAlloc, 7, 7, 4>>>::ingest_command_into_…::EmbeddedPersistenceDiagnostic), 64>>>::{closure#0}::{closure#4}>::{closure#0}> [sha256:d2b449b05715]",
+                    "address": 1107993644,
+                    "bytes": 9936
+                  },
+                  {
+                    "name": "<embassy_futures::join::MaybeDone<prns_runtime_embassy::runtime::request_runner::run_router<personal_hopspot_core::remote_control_executor::HopspotCommandHandle…ng_mutex::raw::CriticalSectionRawMutex, 8, 4, 0, 0, 4, 403>::{closure#0}>>::poll [sha256:8237cb1bce5d]",
+                    "address": 1107769028,
+                    "bytes": 8784
+                  },
+                  {
+                    "name": "prns_runtime::runtime::node::assembly::assemble_node_in_place::<[prns_runtime::runtime::node::recipe::PreConfiguredDestination; 4], personal_hopspot_core::remot…Handle<1>>, prns_runtime::runtime::remote_control::NoRemoteControlHostControls>> [sha256:e1529ab155ce]",
+                    "address": 1108255852,
+                    "bytes": 8320
+                  },
+                  {
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__tcp_task_task::__tcp_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108358424,
+                    "bytes": 7360
+                  },
+                  {
+                    "name": "<prns_interfaces_embassy::wifi_auto::AutoWifi<24>>::run::<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 1196, 5, 8>::{closure#0}",
+                    "address": 1108732252,
+                    "bytes": 7184
+                  },
+                  {
+                    "name": "<embassy_executor::raw::TaskStorage<hopspot_xiao_esp32s3_plus::__main::____embassy_main_task::____embassy_main_task_inner_function::{closure#0}>>::poll",
+                    "address": 1107573368,
+                    "bytes": 5712
+                  },
+                  {
+                    "name": "personal_hopspot_esp32::identity::identity_task",
+                    "address": 1108550268,
+                    "bytes": 5600
+                  },
+                  {
+                    "name": "prns_core::crypto::sign::ed25519_verify",
+                    "address": 1108804968,
+                    "bytes": 5392
+                  },
+                  {
+                    "name": "prns_runtime_embassy::runtime::request_runner::begin_controller_grant_change::<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, 8, 4, 0, 0>",
+                    "address": 1107839948,
+                    "bytes": 4384
+                  },
+                  {
+                    "name": "personal_hopspot_esp32::s3::firmware::run_core::<personal_hopspot_esp32::s3::boards::xiao_esp32s3_plus::XiaoEsp32S3PlusBoard>::{closure#0}::{closure#19}",
+                    "address": 1108694188,
+                    "bytes": 4336
+                  },
+                  {
+                    "name": "<embassy_futures::select::Select<core::future::poll_fn::PollFn<<embassy_sync::signal::Signal<embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex, ()>>::w…:controller::BleConnector>>::{closure#0}> as core::future::future::Future>::poll [sha256:612d63326fca]",
+                    "address": 1108575540,
+                    "bytes": 4320
+                  },
+                  {
+                    "name": "<embassy_futures::join::MaybeDone<<prns_interfaces_embassy::bluetooth_auto::runtime::BluetoothAuto<prns_interfaces_embassy::bluetooth_auto::trouble::backend::Em…c::blocking_mutex::raw::CriticalSectionRawMutex, 500, 5, 8>::{closure#0}>>::poll [sha256:e3da0adebfe5]",
+                    "address": 1108457672,
+                    "bytes": 4256
+                  },
+                  {
+                    "name": "<prns_core::identity::vault::impls::flash::FlashVault<personal_hopspot_esp32::flash::EspRomFlash, 3>>::store_payload",
+                    "address": 1108331016,
+                    "bytes": 4256
+                  }
+                ],
+                "roots": [
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<hopspot_xiao_esp32s3_plus::__main::____embassy_main_task::____embassy_main_task_inner_function::{closure#0}>>::poll",
+                    "address": 1107573368
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__manifold_task_task::__manifold_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1107704880
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__core_one_liveness_task_task::__core_one_liveness_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1107705024
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::bluetooth_auto::__serve_slot_task_task::__serve_slot_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108333172
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::__usb_device_task_task::__usb_device_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108333296
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::__usb_uart_device_task_task::__usb_uart_device_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108339784
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::captive_portal::__dns_server_task_task::__dns_server_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108346824
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::captive_portal::__dhcp_server_task_task::__dhcp_server_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108348612
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::captive_portal::__http_server_task_task::__http_server_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108351596
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::display::__button_task_task::__button_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108356888
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__ble_task_task::__ble_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108358300
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__tcp_task_task::__tcp_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108358424
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__wifi_task_task::__wifi_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108387524
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__espnow_task_task::__espnow_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108387648
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__display_task_task::__display_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108391632
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__watchdog_task_task::__watchdog_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108391756
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::wifi::__tcp_rendezvous_task_task::__tcp_rendezvous_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108392548
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::wifi::__udp_service_discovery_task_task::__udp_service_discovery_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108396484
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::station::__net_task_task::__net_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108412124
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::station::__wifi_connect_task_task::__wifi_connect_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108413488
+                  },
+                  {
+                    "role": "embassy-task",
+                    "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::connectivity::station::__network_ready_task_task::__network_ready_task_task_inner_function::{closure#0}>>::poll",
+                    "address": 1108429984
+                  }
+                ],
+                "direct_call_count": 5194,
+                "largest_modeled_direct_call_chain": {
+                  "bytes": 7360,
+                  "frames": [
+                    {
+                      "name": "<embassy_executor::raw::TaskStorage<personal_hopspot_esp32::s3::firmware::__tcp_task_task::__tcp_task_task_inner_function::{closure#0}>>::poll",
+                      "address": 1108358424,
+                      "frame_bytes": 7360
+                    }
+                  ]
+                },
+                "reservation": {
+                  "kind": "undeclared"
+                },
+                "gaps": [
+                  {
+                    "kind": "functions-without-frame-evidence",
+                    "occurrences": 1847
+                  },
+                  {
+                    "kind": "foreign-or-assembly-frames",
+                    "occurrences": 1845
+                  },
+                  {
+                    "kind": "frame-evidence-without-function",
+                    "occurrences": 1
+                  },
+                  {
+                    "kind": "call-site-outside-function",
+                    "occurrences": 1392
+                  },
+                  {
+                    "kind": "direct-call-outside-functions",
+                    "occurrences": 164
+                  },
+                  {
+                    "kind": "indirect-call",
+                    "occurrences": 25226
+                  },
+                  {
+                    "kind": "root-outside-functions",
+                    "occurrences": 1
+                  },
+                  {
+                    "kind": "interrupt-roots-unresolved",
+                    "occurrences": 1
+                  },
+                  {
+                    "kind": "dynamic-allocation-not-proven-absent",
+                    "occurrences": 1
+                  },
+                  {
+                    "kind": "interrupt-nesting-unmodeled",
+                    "occurrences": 1
+                  },
+                  {
+                    "kind": "stack-reservation-undeclared",
+                    "occurrences": 1
+                  }
+                ],
+                "artifact": {
+                  "path": "work/xiao-esp32s3-plus/stack-evidence.json",
+                  "bytes": 1592742,
+                  "fingerprint": "404f0a28d0e287f28d6d0f38f6a6cc4a3b3fdf314f4e601bf00953a13bf848f6"
+                }
+              }
+            }
+          }
+        },
+        "async_memory": {
+          "kind": "complete",
+          "value": {
+            "task_pool_accounting": "included-in-static-ram",
+            "task_pool_bytes": 15168,
+            "task_pools": [
+              {
+                "task": "hopspot_xiao_esp32s3_plus::__main::__embassy_main",
+                "address": 1070202368,
+                "bytes": 464,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::bluetooth_auto::serve_slot_task",
+                "address": 1070364864,
+                "bytes": 256,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::usb_device_task",
+                "address": 1070365120,
+                "bytes": 3328,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::usb_uart_device_task",
+                "address": 1070368448,
+                "bytes": 3432,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::captive_portal::dns_server_task",
+                "address": 1070371960,
+                "bytes": 200,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::captive_portal::dhcp_server_task",
+                "address": 1070372160,
+                "bytes": 200,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::captive_portal::http_server_task",
+                "address": 1070372360,
+                "bytes": 1184,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::display::button_task",
+                "address": 1070373544,
+                "bytes": 96,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::espnow_task",
+                "address": 1070373640,
+                "bytes": 608,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::display_task",
+                "address": 1070374248,
+                "bytes": 64,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::manifold_task",
+                "address": 1070374312,
+                "bytes": 64,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::watchdog_task",
+                "address": 1070374376,
+                "bytes": 72,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::core_one_liveness_task",
+                "address": 1070374448,
+                "bytes": 64,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::ble_task",
+                "address": 1070374512,
+                "bytes": 64,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::tcp_task",
+                "address": 1070374576,
+                "bytes": 480,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::firmware::wifi_task",
+                "address": 1070375056,
+                "bytes": 64,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::connectivity::wifi::tcp_rendezvous_task",
+                "address": 1070375224,
+                "bytes": 1376,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::connectivity::wifi::udp_service_discovery_task",
+                "address": 1070376600,
+                "bytes": 1472,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::connectivity::station::wifi_connect_task",
+                "address": 1070378072,
+                "bytes": 992,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::connectivity::station::network_ready_task",
+                "address": 1070379064,
+                "bytes": 528,
+                "section": ".bss"
+              },
+              {
+                "task": "personal_hopspot_esp32::s3::connectivity::station::net_task",
+                "address": 1070379592,
+                "bytes": 160,
+                "section": ".bss"
+              }
+            ],
+            "scenario_futures": {
+              "kind": "measured",
+              "futures": [
+                {
+                  "scenario": "sx126x",
+                  "bytes": 832
+                },
+                {
+                  "scenario": "lr1110",
+                  "bytes": 932
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "schema_version": 9,
+      "source": {
         "kind": "clean-commit",
         "commit": "875203b20a6f73648f347b3c6ab04db3c5c5082d"
       },

@@ -177,6 +177,10 @@ The `hopspot-xiao-esp32s3-wio-sx1262` ESP workspace package builds the headless 
 
 The board port comes from [PR #239](https://github.com/KenAKAFrosty/Prns/pull/239). Current Remote Control owns regional radio configuration; the PR's older standalone flasher `configure` command and radio-profile storage format are not imported. That PR therefore still contains separate provisioning work beyond this board integration.
 
+### XIAO ESP32-S3 Plus
+
+The `hopspot-xiao-esp32s3-plus` ESP workspace package builds the headless 16 MiB flash / 8 MiB Octal PSRAM board with Wi-Fi Auto, TCP client, BLE Auto, ESP-NOW, and USB Auto. It has no LoRa radio and claims no expansion pin, so a stacked carrier or radio board stays undriven. The catalog lists it as `xiao-esp32s3-plus` in qualification. Build it with `cargo xiao-s3-plus` in the ESP workspace, or flash it and provision Wi-Fi with `./tools/prns run device.hopspot.flash-local -- xiao-esp32s3-plus --wifi configure`.
+
 ### RAK WisMesh 1W
 
 `./tools/prns build hopspot rak10724` builds the RAK3401 / RAK13302 release UF2 adapted from [PR #247](https://github.com/KenAKAFrosty/Prns/pull/247). It uses the current S140 6.1.1 startup and regional radio controls, with the contributor's SKY66122 power mapping. Its memory profile participates in the canonical resource and architecture assurance matrix. The public catalog uses the shared `RAK4631` volume and `WisBlock-RAK4631-Board` identity with S140 6.1.1. The website requires kit confirmation because the WisBlock RAK4631 and WisMesh 1W recipes have different radio hardware and USB application identities.

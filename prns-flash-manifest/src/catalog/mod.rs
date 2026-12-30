@@ -1208,10 +1208,13 @@ mod tests {
                 "seeed-sensecap-solar-node-p1"
             ]
         );
-        assert!(catalog
+        let qualification = catalog
             .boards
             .iter()
-            .all(|board| board.availability == BoardAvailability::Shipping));
+            .filter(|board| board.availability == BoardAvailability::Qualification)
+            .map(|board| board.slug.as_str())
+            .collect::<Vec<_>>();
+        assert_eq!(qualification, ["xiao-esp32s3-plus"]);
         Ok(())
     }
 
@@ -1306,6 +1309,11 @@ mod tests {
                 ),
                 ("rak10724", None, None),
                 ("seeed-sensecap-solar-node-p1", None, None),
+                (
+                    "xiao-esp32s3-plus",
+                    Some(16_777_216),
+                    Some(("partitions-hopspot-16mb.csv", "16mb"))
+                ),
             ]
         );
         Ok(())
@@ -1400,6 +1408,11 @@ mod tests {
                     "seeed-sensecap-solar-node-p1",
                     "sensecap-solar-node",
                     "thumbv7em-none-eabihf"
+                ),
+                (
+                    "xiao-esp32s3-plus",
+                    "xiao-esp32s3-plus",
+                    "xtensa-esp32s3-none-elf"
                 ),
             ]
         );
@@ -1838,7 +1851,8 @@ mod tests {
                 "heltec-v4-r8",
                 "heltec-e290",
                 "t-beam-supreme",
-                "xiao-esp32s3-wio-sx1262"
+                "xiao-esp32s3-wio-sx1262",
+                "xiao-esp32s3-plus"
             ]
         );
         Ok(())

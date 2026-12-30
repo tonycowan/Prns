@@ -55,3 +55,5 @@ c6 = "build --release -p hopspot-xiao-esp32-c6 --target riscv32imac-unknown-none
 c6-flash = "run --release -p hopspot-xiao-esp32-c6 --target riscv32imac-unknown-none-elf -Zbuild-std=core,alloc"
 
 xiao-s3-wio = "build --release -p hopspot-xiao-esp32s3-wio-sx1262 --target xtensa-esp32s3-none-elf -Zbuild-std=core,alloc"
+xiao-s3-plus = "build --release -p hopspot-xiao-esp32s3-plus --target xtensa-esp32s3-none-elf -Zbuild-std=core,alloc"
+xiao-s3-plus-flash = "run --release -p hopspot-xiao-esp32s3-plus --target xtensa-esp32s3-none-elf -Zbuild-std=core,alloc -- --partition-table partitions-hopspot-16mb.csv"

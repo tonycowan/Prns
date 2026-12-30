@@ -27,9 +27,19 @@ macro_rules! firmware_app_descriptor {
 }
 
 #[cfg(all(feature = "display", any(test, target_arch = "xtensa")))]
+#[cfg_attr(
+    all(target_arch = "xtensa", not(feature = "lora")),
+    allow(
+        dead_code,
+        reason = "every display-equipped S3 board carries an SX1262, so a radio-less build leaves the panel adapters unused"
+    )
+)]
 mod display_runtime;
 
-#[cfg(all(feature = "display", any(test, target_arch = "xtensa")))]
+#[cfg(all(
+    feature = "display",
+    any(test, all(target_arch = "xtensa", feature = "lora"))
+))]
 #[path = "s3/boards/heltec_e290/ssd1680.rs"]
 mod heltec_e290_ssd1680;
 
@@ -39,6 +49,13 @@ mod heltec_e290_ssd1680;
     allow(
         dead_code,
         reason = "host tests exercise the platform state adapter while hardware methods compile on Xtensa"
+    )
+)]
+#[cfg_attr(
+    all(target_arch = "xtensa", not(feature = "lora")),
+    allow(
+        dead_code,
+        reason = "every display-equipped S3 board carries an SX1262, so a radio-less build leaves the panel adapters unused"
     )
 )]
 mod immediate_display;

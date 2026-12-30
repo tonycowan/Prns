@@ -1361,7 +1361,7 @@ fn read_uf2_identity(path: &Path) -> Option<Uf2BootloaderIdentity> {
 
 pub fn identity_offset(slug: &str) -> Option<u32> {
     match slug {
-        "heltec-v4" | "heltec-v4-r8" | "heltec-e290" => Some(0x00E7_D000),
+        "heltec-v4" | "heltec-v4-r8" | "heltec-e290" | "xiao-esp32s3-plus" => Some(0x00E7_D000),
         "heltec-v3" | "heltec-wireless-stick-lite-v3" | "t-beam-supreme" => Some(0x0067_D000),
         "xiao-esp32-c6" => Some(0x003D_F000),
         "t-echo" => Some(0x000E_2000),
@@ -3420,6 +3420,7 @@ error: could not compile `personal-hopspot-esp32` (lib) due to 1 previous error
     fn hopspot_flash_writes_rc_vault_for_esp_and_uf2_boards() {
         assert!(hopspot_flash_writes_rc_vault("heltec-v4"));
         assert!(hopspot_flash_writes_rc_vault("heltec-v4-r8"));
+        assert_eq!(identity_offset("xiao-esp32s3-plus"), Some(0x00E7_D000));
         assert!(hopspot_flash_writes_rc_vault("t-echo"));
         assert!(hopspot_flash_writes_rc_vault("rak4631"));
         assert!(hopspot_flash_writes_rc_vault("rak10724"));

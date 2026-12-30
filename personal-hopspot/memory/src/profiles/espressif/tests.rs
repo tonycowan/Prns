@@ -21,6 +21,7 @@ fn partition_tables_bind_to_generic_regions() {
         &HELTEC_WIRELESS_STICK_LITE_V3,
         &T_BEAM_SUPREME,
         &XIAO_ESP32_C6,
+        &XIAO_ESP32S3_PLUS,
     ] {
         let table = esp_partition_table(profile.id);
         assert!(table.is_some());
@@ -37,7 +38,7 @@ fn checked_partition_csvs_match_the_canonical_profiles() {
     let four_mib = include_str!("../../../../embedded/esp32/partitions-hopspot-4mb.csv");
     let sixteen_mib_ab = include_str!("../../../../embedded/esp32/partitions-hopspot-16mb-ab.csv");
 
-    for profile in [&HELTEC_V4, &HELTEC_V4_R8, &HELTEC_E290] {
+    for profile in [&HELTEC_V4, &HELTEC_V4_R8, &HELTEC_E290, &XIAO_ESP32S3_PLUS] {
         assert_partition_csv(profile, sixteen_mib);
     }
     assert_partition_csv(&T_BEAM_SUPREME, eight_mib);

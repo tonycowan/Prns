@@ -1,47 +1,55 @@
-use core::cell::RefCell;
-
-use embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex;
-use embassy_sync::blocking_mutex::Mutex;
-use embassy_sync::signal::Signal;
-
 use personal_hopspot_core::{GnssAvailability, GnssReceiverCommand, GnssSnapshot};
 
-/// The board-neutral control and observation seam shared by ESP32 GNSS adapters.
-///
-/// Commands are edge-triggered through [`Signal`], while the latest coherent snapshot remains
-/// readable by the display task without coupling it to a particular UART or receiver chipset.
-pub(crate) struct GnssShared {
-    command: Signal<CriticalSectionRawMutex, GnssReceiverCommand>,
-    snapshot: Mutex<CriticalSectionRawMutex, RefCell<GnssSnapshot>>,
-}
+#[cfg(feature = "lora")]
+pub(crate) use shared::GnssShared;
 
-impl GnssShared {
-    pub(crate) const fn new() -> Self {
-        Self {
-            command: Signal::new(),
-            snapshot: Mutex::new(RefCell::new(GnssSnapshot::Disabled)),
+#[cfg(feature = "lora")]
+mod shared {
+    use core::cell::RefCell;
+
+    use embassy_sync::blocking_mutex::raw::CriticalSectionRawMutex;
+    use embassy_sync::blocking_mutex::Mutex;
+    use embassy_sync::signal::Signal;
+
+    use personal_hopspot_core::{GnssReceiverCommand, GnssSnapshot};
+
+    /// The board-neutral control and observation seam shared by ESP32 GNSS adapters.
+    ///
+    /// Commands are edge-triggered through [`Signal`], while the latest coherent snapshot remains
+    /// readable by the display task without coupling it to a particular UART or receiver chipset.
+    pub(crate) struct GnssShared {
+        command: Signal<CriticalSectionRawMutex, GnssReceiverCommand>,
+        snapshot: Mutex<CriticalSectionRawMutex, RefCell<GnssSnapshot>>,
+    }
+
+    impl GnssShared {
+        pub(crate) const fn new() -> Self {
+            Self {
+                command: Signal::new(),
+                snapshot: Mutex::new(RefCell::new(GnssSnapshot::Disabled)),
+            }
         }
-    }
 
-    pub(crate) fn control(&self, command: GnssReceiverCommand) {
-        self.publish(match command {
-            GnssReceiverCommand::Enable => GnssSnapshot::Starting,
-            GnssReceiverCommand::Disable => GnssSnapshot::Disabled,
-        });
-        self.command.signal(command);
-    }
+        pub(crate) fn control(&self, command: GnssReceiverCommand) {
+            self.publish(match command {
+                GnssReceiverCommand::Enable => GnssSnapshot::Starting,
+                GnssReceiverCommand::Disable => GnssSnapshot::Disabled,
+            });
+            self.command.signal(command);
+        }
 
-    pub(crate) fn snapshot(&self) -> GnssSnapshot {
-        self.snapshot.lock(|snapshot| *snapshot.borrow())
-    }
+        pub(crate) fn snapshot(&self) -> GnssSnapshot {
+            self.snapshot.lock(|snapshot| *snapshot.borrow())
+        }
 
-    pub(crate) async fn wait_command(&self) -> GnssReceiverCommand {
-        self.command.wait().await
-    }
+        pub(crate) async fn wait_command(&self) -> GnssReceiverCommand {
+            self.command.wait().await
+        }
 
-    pub(crate) fn publish(&self, snapshot: GnssSnapshot) {
-        self.snapshot
-            .lock(|current| *current.borrow_mut() = snapshot);
+        pub(crate) fn publish(&self, snapshot: GnssSnapshot) {
+            self.snapshot
+                .lock(|current| *current.borrow_mut() = snapshot);
+        }
     }
 }
 

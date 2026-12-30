@@ -86,7 +86,7 @@ impl EspFirmwareMemory {
         }
     }
 
-    #[cfg(target_arch = "xtensa")]
+    #[cfg(all(target_arch = "xtensa", feature = "lora"))]
     pub(crate) const fn radio_profile_pages(&self) -> [u32; 2] {
         let region = self.region(RegionRole::RadioProfile);
         let page_bytes = self.journal().page_bytes;

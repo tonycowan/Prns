@@ -63,6 +63,14 @@ ESP_MEMORY_CONTRACTS = {
             "partition-table": (0x00008000, 0x00009000),
         },
     },
+    "xiao-esp32s3-plus": {
+        "profile": "xiao-esp32s3-plus",
+        "regions": {
+            "application": (0x00010000, 0x00e7d000),
+            "bootloader": (0x00000000, 0x00008000),
+            "partition-table": (0x00008000, 0x00009000),
+        },
+    },
 }
 
 UF2_MEMORY_CONTRACTS = {

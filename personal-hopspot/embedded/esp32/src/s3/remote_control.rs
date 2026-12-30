@@ -2,16 +2,18 @@ use super::*;
 use crate::persistence::S3SharedFlash;
 use personal_hopspot_core::display::{DisplayBlankReason, DisplayVisibility, MonotonicMillis};
 use personal_rns::interfaces::InterfaceMode;
+#[cfg(feature = "lora")]
+use personal_rns::remote_control::RemoteControlLoRaOutcome;
 use personal_rns::remote_control::{
     RemoteControlApplyOutcome, RemoteControlCapabilities, RemoteControlDiscoveryGroups,
     RemoteControlDiscoveryGroupsInventoryOutcome, RemoteControlDiscoveryGroupsReplaceOutcome,
     RemoteControlDisplayAutoOff, RemoteControlDisplayVisibility, RemoteControlEspRadioMode,
     RemoteControlGnssPower, RemoteControlGroupOutcome, RemoteControlInterfacePower,
-    RemoteControlLoRaOutcome, RemoteControlModeOutcome, RemoteControlPowerOutcome,
-    RemoteControlRequestKind, RemoteControlStationUplink, RemoteControlSystemPower,
-    RemoteControlTargetSealingKey, RemoteControlWifiConfirmationRemaining,
-    RemoteControlWifiCredentialRevision, RemoteControlWifiStageOutcome,
-    RemoteControlWifiTransactionStatus, REMOTE_CONTROL_WIFI_CONFIRMATION_WINDOW_SECONDS,
+    RemoteControlModeOutcome, RemoteControlPowerOutcome, RemoteControlRequestKind,
+    RemoteControlStationUplink, RemoteControlSystemPower, RemoteControlTargetSealingKey,
+    RemoteControlWifiConfirmationRemaining, RemoteControlWifiCredentialRevision,
+    RemoteControlWifiStageOutcome, RemoteControlWifiTransactionStatus,
+    REMOTE_CONTROL_WIFI_CONFIRMATION_WINDOW_SECONDS,
 };
 use personal_rns::runtime::{
     RemoteControlHostCommand, RemoteControlHostCommandError, RemoteControlHostResponse,

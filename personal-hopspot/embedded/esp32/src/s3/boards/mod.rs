@@ -18,3 +18,6 @@ mod heltec_frontend;
 mod wio_sx1262_frontend;
 #[cfg(feature = "lora")]
 pub mod xiao_esp32s3_wio_sx1262;
+
+#[cfg(not(feature = "lora"))]
+pub mod xiao_esp32s3_plus;

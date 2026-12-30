@@ -112,6 +112,11 @@
       "target": "xtensa-esp32s3-none-elf"
     },
     {
+      "manifest": "personal-hopspot/embedded/esp32/boards/xiao-esp32s3-plus/Cargo.toml",
+      "name": "esp32-s3-xiao-esp32s3-plus",
+      "target": "xtensa-esp32s3-none-elf"
+    },
+    {
       "manifest": "personal-hopspot/embedded/esp32/boards/heltec-v4/Cargo.toml",
       "name": "esp32-s3-heltec",
       "target": "xtensa-esp32s3-none-elf"
@@ -200,6 +205,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -388,6 +394,9 @@
           "alloc"
         ],
         "esp32-s3-tbeam": [
+          "alloc"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -799,6 +808,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "host-c-linux": [],
@@ -910,6 +920,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "ios": [],
         "nrf52840": []
@@ -969,6 +980,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "std"
         ],
@@ -1138,6 +1153,9 @@
         "esp32-s3-tbeam": [
           "alloc"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc"
         ],
@@ -1275,6 +1293,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "bitfield",
@@ -1297,6 +1316,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "bitfield-macros",
@@ -1350,6 +1370,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -1428,6 +1449,9 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "std"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -1597,6 +1621,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -1671,6 +1696,9 @@
         "esp32-s3-tbeam": [
           "zeroize"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "zeroize"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "zeroize"
         ],
@@ -1730,6 +1758,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -1934,6 +1963,9 @@
         "esp32-s3-tbeam": [
           "uuid"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "uuid"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "uuid"
         ]
@@ -2066,6 +2098,9 @@
         "esp32-s3-tbeam": [
           "uuid"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "uuid"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "uuid"
         ]
@@ -2135,6 +2170,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "byte-slice-cast",
@@ -2166,6 +2202,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -2259,6 +2296,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -2398,6 +2436,10 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "std"
@@ -2517,6 +2559,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -2646,6 +2691,9 @@
           "block-padding"
         ],
         "esp32-s3-tbeam": [
+          "block-padding"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "block-padding"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -2838,6 +2886,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "host-c-linux": [],
@@ -2985,6 +3034,10 @@
           "rng",
           "zeroize"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "rng",
+          "zeroize"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "rng",
           "zeroize"
@@ -3087,6 +3140,9 @@
           "block-padding"
         ],
         "esp32-s3-tbeam": [
+          "block-padding"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "block-padding"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -3373,6 +3429,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -3515,6 +3572,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "const-default",
@@ -3548,6 +3606,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -3710,6 +3769,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "convert_case",
@@ -3767,6 +3827,10 @@
           "no-cache-pad"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "no-cache-pad"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "no-cache-pad"
         ],
@@ -4138,6 +4202,10 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "std"
@@ -4261,6 +4329,9 @@
           "restore-state-u32"
         ],
         "esp32-s3-tbeam": [
+          "restore-state-u32"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "restore-state-u32"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -4659,6 +4730,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [
           "std"
@@ -4746,6 +4818,9 @@
         "esp32-s3-tbeam": [
           "rand_core"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "rand_core"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "rand_core"
         ],
@@ -4803,6 +4878,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -4970,6 +5046,13 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "digest",
+          "precomputed-tables",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "digest",
           "precomputed-tables",
@@ -5196,6 +5279,10 @@
           "default",
           "suggestions"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "suggestions"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "suggestions"
@@ -5232,6 +5319,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "darling",
@@ -5272,6 +5360,10 @@
           "suggestions"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "suggestions"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "suggestions"
         ],
@@ -5379,6 +5471,10 @@
           "strsim",
           "suggestions"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "strsim",
+          "suggestions"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "strsim",
           "suggestions"
@@ -5415,6 +5511,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "darling_core",
@@ -5455,6 +5552,10 @@
           "suggestions"
         ],
         "esp32-s3-tbeam": [
+          "strsim",
+          "suggestions"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "strsim",
           "suggestions"
         ],
@@ -5508,6 +5609,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "nrf52840": []
@@ -5535,6 +5637,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "darling_macro",
@@ -5557,6 +5660,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "darling_macro",
@@ -5763,6 +5867,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "delegate",
@@ -5849,6 +5954,11 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "oid",
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "oid",
           "zeroize"
@@ -6044,6 +6154,10 @@
           "block-buffer",
           "core-api"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "block-buffer",
+          "core-api"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "block-buffer",
           "core-api"
@@ -6219,6 +6333,13 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "block-api",
+          "default",
+          "mac",
+          "rand_core",
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "block-api",
           "default",
           "mac",
@@ -6999,6 +7120,9 @@
         "esp32-s3-tbeam": [
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default"
         ]
@@ -7022,6 +7146,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "display-interface-i2c",
@@ -7043,6 +7168,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "display-interface-spi",
@@ -7178,6 +7304,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "docsplay",
@@ -7200,6 +7327,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "docsplay-macros",
@@ -7267,6 +7395,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -7433,6 +7564,9 @@
           "alloc"
         ],
         "esp32-s3-tbeam": [
+          "alloc"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -7636,6 +7770,15 @@
           "strobe-rs",
           "zeroize"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "batch",
+          "fast",
+          "rand_core",
+          "signature",
+          "strobe-rs",
+          "zeroize"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "batch",
@@ -7816,6 +7959,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": [
           "time"
@@ -7841,6 +7985,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": [
           "_platform",
@@ -7868,6 +8013,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -7908,6 +8054,9 @@
         "esp32-s3-tbeam": [
           "timer-item-size-6-words"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "timer-item-size-6-words"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "timer-item-size-6-words"
         ],
@@ -7946,6 +8095,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -7975,6 +8125,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -8166,6 +8317,16 @@
           "tcp",
           "udp"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "dhcpv4",
+          "dns",
+          "medium-ethernet",
+          "multicast",
+          "proto-ipv4",
+          "proto-ipv6",
+          "tcp",
+          "udp"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "dhcpv4",
           "dns",
@@ -8247,6 +8408,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -8285,6 +8447,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -8337,6 +8500,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "embassy-sync",
@@ -8369,6 +8533,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "embassy-sync",
@@ -8402,6 +8567,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -8444,6 +8610,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -8499,6 +8666,9 @@
         "esp32-s3-tbeam": [
           "tick-hz-1_000_000"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "tick-hz-1_000_000"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "tick-hz-1_000_000"
         ],
@@ -8535,6 +8705,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -8568,6 +8739,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -8607,6 +8779,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -8647,6 +8820,9 @@
         "esp32-s3-tbeam": [
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default"
         ]
@@ -8671,6 +8847,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "embedded-can",
@@ -8720,6 +8897,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -8779,6 +8959,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -8868,6 +9051,9 @@
         "esp32-s3-tbeam": [
           "unproven"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "unproven"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "unproven"
         ],
@@ -8911,6 +9097,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -8950,6 +9137,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -8989,6 +9177,9 @@
         "esp32-s3-tbeam": [
           "async"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "async"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "async"
         ],
@@ -9026,6 +9217,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -9063,6 +9255,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -9101,6 +9294,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -9138,6 +9332,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -9177,6 +9372,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -9215,6 +9411,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -9253,6 +9450,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "host-c-linux": [],
@@ -9308,6 +9506,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "host-c-linux": [],
@@ -9425,6 +9624,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "enumset",
@@ -9467,6 +9667,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "enumset_derive",
@@ -9567,6 +9768,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-macos": []
       },
@@ -9688,6 +9890,12 @@
           "global-allocator",
           "internal-heap-stats"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "compat",
+          "default",
+          "global-allocator",
+          "internal-heap-stats"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "compat",
           "default",
@@ -9751,6 +9959,13 @@
           "println"
         ],
         "esp32-s3-tbeam": [
+          "esp32c6",
+          "esp32s3",
+          "panic-handler",
+          "print-float-registers",
+          "println"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "esp32c6",
           "esp32s3",
           "panic-handler",
@@ -9827,6 +10042,13 @@
           "esp32s3",
           "validation"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "esp-rom-sys",
+          "esp32c6",
+          "esp32s3",
+          "validation"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "esp-rom-sys",
@@ -9867,6 +10089,9 @@
           "build"
         ],
         "esp32-s3-tbeam": [
+          "build"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "build"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -9977,6 +10202,19 @@
           "rt",
           "unstable"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "__bluetooth",
+          "__usb_otg",
+          "critical-section",
+          "default",
+          "esp32c6",
+          "esp32s3",
+          "exception-handler",
+          "float-save-restore",
+          "requires-unstable",
+          "rt",
+          "unstable"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "__bluetooth",
           "__usb_otg",
@@ -10053,6 +10291,13 @@
           "rtc-fast",
           "rtc-slow"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "__esp_idf_bootloader",
+          "has-lp-core",
+          "has-ulp-core",
+          "rtc-fast",
+          "rtc-slow"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "__esp_idf_bootloader",
           "has-lp-core",
@@ -10116,6 +10361,12 @@
           "esp32c6",
           "esp32s3"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "_device-selected",
+          "build-script",
+          "esp32c6",
+          "esp32s3"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "_device-selected",
           "build-script",
@@ -10161,6 +10412,10 @@
           "esp32s3"
         ],
         "esp32-s3-tbeam": [
+          "esp32c6",
+          "esp32s3"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "esp32c6",
           "esp32s3"
         ],
@@ -10225,6 +10480,13 @@
           "no-op"
         ],
         "esp32-s3-tbeam": [
+          "esp32c6",
+          "esp32s3",
+          "jtag-serial",
+          "log-04",
+          "no-op"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "esp32c6",
           "esp32s3",
           "jtag-serial",
@@ -10336,6 +10598,18 @@
           "wifi",
           "xtensa-lx-rt"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "__has_unstable_feature_enabled",
+          "ble",
+          "coex",
+          "esp-alloc",
+          "esp-now",
+          "esp32c6",
+          "esp32s3",
+          "unstable",
+          "wifi",
+          "xtensa-lx-rt"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "__has_unstable_feature_enabled",
           "ble",
@@ -10404,6 +10678,12 @@
           "esp32s3",
           "ipc-implementations"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "esp-sync",
+          "esp32c6",
+          "esp32s3",
+          "ipc-implementations"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "esp-sync",
           "esp32c6",
@@ -10466,6 +10746,10 @@
           "esp32s3"
         ],
         "esp32-s3-tbeam": [
+          "esp32c6",
+          "esp32s3"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "esp32c6",
           "esp32s3"
         ],
@@ -10543,6 +10827,14 @@
           "esp32c6",
           "esp32s3"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "default",
+          "embassy",
+          "esp-radio",
+          "esp32c6",
+          "esp32s3"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "default",
@@ -10593,6 +10885,10 @@
           "esp32c6",
           "esp32s3"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "esp32c6",
+          "esp32s3"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "esp32c6",
           "esp32s3"
@@ -10639,6 +10935,10 @@
           "esp32sx",
           "fs"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "esp32sx",
+          "fs"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "esp32sx",
           "fs"
@@ -10678,6 +10978,9 @@
         "esp32-s3-tbeam": [
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default"
         ]
@@ -10714,6 +11017,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -10764,6 +11070,11 @@
           "rt"
         ],
         "esp32-s3-tbeam": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "critical-section",
           "default",
           "rt"
@@ -10822,6 +11133,11 @@
           "default",
           "rt"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "critical-section",
           "default",
@@ -10872,6 +11188,11 @@
           "rt"
         ],
         "esp32-s3-tbeam": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "critical-section",
           "default",
           "rt"
@@ -10930,6 +11251,11 @@
           "default",
           "rt"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "critical-section",
           "default",
@@ -10980,6 +11306,11 @@
           "rt"
         ],
         "esp32-s3-tbeam": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "critical-section",
           "default",
           "rt"
@@ -11038,6 +11369,11 @@
           "default",
           "rt"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "critical-section",
           "default",
@@ -11088,6 +11424,11 @@
           "rt"
         ],
         "esp32-s3-tbeam": [
+          "critical-section",
+          "default",
+          "rt"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "critical-section",
           "default",
           "rt"
@@ -11560,6 +11901,11 @@
           "num-traits",
           "ratio"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "num-traits",
+          "ratio"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "num-traits",
@@ -11702,6 +12048,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "std"
         ],
@@ -11886,6 +12236,9 @@
         "esp32-s3-tbeam": [
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default"
         ]
@@ -12008,6 +12361,14 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "async-await",
+          "default",
+          "executor",
+          "futures-executor",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "async-await",
           "default",
@@ -12213,6 +12574,13 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "default",
+          "futures-sink",
+          "sink",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "default",
           "futures-sink",
@@ -12395,6 +12763,11 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "default",
           "std"
@@ -12540,6 +12913,9 @@
         "esp32-s3-tbeam": [
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "std"
         ],
@@ -12626,6 +13002,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "futures-intrusive",
@@ -12691,6 +13068,9 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "std"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -12808,6 +13188,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "ios": [],
         "nrf52840": []
@@ -12917,6 +13298,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "std"
         ],
@@ -13059,6 +13444,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "std"
         ],
@@ -13392,6 +13781,21 @@
           "slab",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "async-await",
+          "async-await-macro",
+          "channel",
+          "futures-channel",
+          "futures-io",
+          "futures-macro",
+          "futures-sink",
+          "io",
+          "memchr",
+          "sink",
+          "slab",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "async-await",
@@ -13591,6 +13995,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "gcd",
@@ -13767,6 +14172,9 @@
         "esp32-s3-tbeam": [
           "more_lengths"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "more_lengths"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "more_lengths"
         ],
@@ -13861,6 +14269,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -13980,6 +14389,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -14306,6 +14716,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -14395,6 +14806,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-macos": []
       },
@@ -14429,6 +14841,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -14470,6 +14883,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -14529,6 +14943,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -14609,6 +15024,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -14684,6 +15100,9 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "zeroize"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -14854,6 +15273,23 @@
       },
       "name": "hopspot-xiao-esp32-c6",
       "source": "personal-hopspot/embedded/esp32/boards/xiao-esp32-c6",
+      "unsafe": {
+        "blocks": 0,
+        "externs": 0,
+        "functions": 0,
+        "impls": 0,
+        "tokens": 0
+      },
+      "version": "0.1.0"
+    },
+    {
+      "graphs": {
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ]
+      },
+      "name": "hopspot-xiao-esp32s3-plus",
+      "source": "personal-hopspot/embedded/esp32/boards/xiao-esp32s3-plus",
       "unsafe": {
         "blocks": 0,
         "externs": 0,
@@ -15038,6 +15474,9 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "zeroize"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -15459,6 +15898,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "nrf52840": []
@@ -15577,6 +16017,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -15802,6 +16243,10 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "std"
@@ -15857,6 +16302,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "indoc",
@@ -15958,6 +16404,9 @@
         "esp32-s3-tbeam": [
           "block-padding"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "block-padding"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "block-padding"
         ],
@@ -16006,6 +16455,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "instability",
@@ -16107,6 +16557,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "std"
         ],
@@ -16273,6 +16727,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -16355,6 +16810,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "std"
         ],
@@ -16526,6 +16985,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -16846,6 +17306,9 @@
         "esp32-s3-tbeam": [
           "rust-allocator"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "rust-allocator"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "rust-allocator"
         ],
@@ -16950,6 +17413,11 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "extra_traits",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "extra_traits",
           "std"
@@ -17176,6 +17644,9 @@
         "esp32-s3-tbeam": [
           "const_mut_refs"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "const_mut_refs"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "const_mut_refs"
         ]
@@ -17356,6 +17827,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -17445,6 +17917,10 @@
           "atomic_usize",
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "atomic_usize",
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "atomic_usize",
           "default"
@@ -17500,6 +17976,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "release_max_level_info",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "release_max_level_info",
           "std"
         ],
@@ -17711,6 +18191,10 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "std"
@@ -17900,6 +18384,9 @@
         "esp32-s3-tbeam": [
           "map"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "map"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "map"
         ],
@@ -18046,6 +18533,13 @@
           "syn1",
           "syn2"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "macros",
+          "syn",
+          "syn1",
+          "syn2"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "macros",
@@ -18073,6 +18567,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "manyhow-macros",
@@ -18137,6 +18632,11 @@
           "pulldown-cmark"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "doctests",
+          "pulldown-cmark"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "doctests",
           "pulldown-cmark"
@@ -18353,6 +18853,11 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "default",
@@ -18509,6 +19014,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "ios": [],
         "nrf52840": []
@@ -18714,6 +19220,11 @@
           "os-poll"
         ],
         "esp32-s3-tbeam": [
+          "net",
+          "os-ext",
+          "os-poll"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "net",
           "os-ext",
           "os-poll"
@@ -19028,6 +19539,9 @@
         "esp32-s3-tbeam": [
           "unstable"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "unstable"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "unstable"
         ],
@@ -19071,6 +19585,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -19186,6 +19701,12 @@
           "gateway"
         ],
         "esp32-s3-tbeam": [
+          "android-extra",
+          "apple-system-configuration-extra",
+          "default",
+          "gateway"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "android-extra",
           "apple-system-configuration-extra",
           "default",
@@ -19790,6 +20311,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": []
       },
@@ -19982,6 +20504,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "std"
         ],
@@ -22326,6 +22852,10 @@
           "elf",
           "read_core"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "elf",
+          "read_core"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "elf",
           "read_core"
@@ -22748,6 +23278,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": []
       },
@@ -22934,6 +23465,11 @@
           "embedded",
           "remote-control-pairing"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "display",
+          "embedded",
+          "remote-control-pairing"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "display",
           "embedded",
@@ -23103,6 +23639,22 @@
           "usb",
           "wifi-auto"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "bluetooth-auto",
+          "default",
+          "display",
+          "esp-now",
+          "esp32s3fn8",
+          "firmware-update",
+          "heltec-v3",
+          "jtag-logging",
+          "lora",
+          "remote-control-pairing",
+          "silent-logging",
+          "tcp",
+          "usb",
+          "wifi-auto"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "bluetooth-auto",
           "default",
@@ -23177,6 +23729,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [
           "linker-addresses"
@@ -23565,6 +24118,21 @@
           "usb",
           "wifi-auto"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "bluetooth-auto",
+          "embassy-host",
+          "esp-now",
+          "external-alloc",
+          "flash",
+          "log",
+          "lora",
+          "remote-control-path-table",
+          "tcp",
+          "tcp-dns",
+          "usb",
+          "wifi-auto"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "bluetooth-auto",
@@ -23762,6 +24330,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -23836,6 +24405,9 @@
           "alloc"
         ],
         "esp32-s3-tbeam": [
+          "alloc"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -24110,6 +24682,14 @@
           "std",
           "unsafe-assume-single-core"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "critical-section",
+          "default",
+          "fallback",
+          "require-cas",
+          "std",
+          "unsafe-assume-single-core"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "critical-section",
           "default",
@@ -24235,6 +24815,9 @@
         "esp32-s3-tbeam": [
           "portable-atomic"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "portable-atomic"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "portable-atomic"
         ]
@@ -24259,6 +24842,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "portable_atomic_enum_macros",
@@ -24704,6 +25288,20 @@
           "tokio-host"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "ed25519-batch",
+          "embassy-host",
+          "external-alloc",
+          "flash",
+          "movable-frame-forwarding",
+          "remote-control-path-table",
+          "remote-control-tcp-client",
+          "resource-work-offload",
+          "rns-management-wire",
+          "std",
+          "tokio-host"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "ed25519-batch",
           "embassy-host",
@@ -25169,6 +25767,17 @@
           "usb",
           "wifi-auto"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "bluetooth-auto",
+          "bluetooth-auto-trouble",
+          "esp-now",
+          "log",
+          "lora",
+          "tcp",
+          "tcp-dns",
+          "usb",
+          "wifi-auto"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "bluetooth-auto",
           "bluetooth-auto-trouble",
@@ -25472,6 +26081,16 @@
           "usb",
           "wifi-auto"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "bluetooth-auto",
+          "bluetooth-auto-runtime",
+          "log",
+          "network-device-selection",
+          "serial",
+          "tcp",
+          "usb",
+          "wifi-auto"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "bluetooth-auto",
           "bluetooth-auto-runtime",
@@ -25595,6 +26214,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -25836,6 +26456,16 @@
           "resource-bzip2",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "external-alloc",
+          "movable-frame-forwarding",
+          "remote-control-path-table",
+          "remote-control-tcp-host",
+          "remote-control-wifi-host",
+          "resource-bzip2",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "external-alloc",
@@ -26024,6 +26654,12 @@
           "remote-control-path-table",
           "remote-control-tcp-host"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "log",
+          "remote-control-path-table",
+          "remote-control-tcp-host"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "log",
@@ -26178,6 +26814,10 @@
           "remote-control-tcp-host"
         ],
         "esp32-s3-tbeam": [
+          "remote-control-path-table",
+          "remote-control-tcp-host"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "remote-control-path-table",
           "remote-control-tcp-host"
         ],
@@ -26345,6 +26985,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "proc-macro-crate",
@@ -26442,6 +27083,14 @@
           "quote",
           "smallvec"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "parser",
+          "proc-macro",
+          "proc-macro2",
+          "quote",
+          "smallvec"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "parser",
@@ -26521,6 +27170,10 @@
           "proc-macro"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "proc-macro"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "proc-macro"
         ],
@@ -26725,6 +27378,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "pulldown-cmark",
@@ -26979,6 +27633,10 @@
           "default",
           "proc-macro"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "proc-macro"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "proc-macro"
@@ -27092,6 +27750,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "ral-registers",
@@ -27306,6 +27965,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -27362,6 +28022,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -27413,6 +28074,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [
           "os_rng",
@@ -28161,6 +28823,9 @@
         "esp32-s3-tbeam": [
           "unstable"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "unstable"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "unstable"
         ]
@@ -28247,6 +28912,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -28288,6 +28954,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -28394,6 +29061,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -28761,6 +29429,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "nrf-dfu-browser": [],
@@ -28826,6 +29495,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "ryu",
@@ -28914,6 +29584,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -29075,6 +29746,9 @@
         "esp32-s3-tbeam": [
           "openocd-semihosting"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "openocd-semihosting"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "openocd-semihosting"
         ]
@@ -29178,6 +29852,10 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "std"
         ],
@@ -29371,6 +30049,13 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "default",
+          "derive",
+          "serde_derive",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "default",
           "derive",
@@ -29611,6 +30296,11 @@
           "result",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "result",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "result",
@@ -29738,6 +30428,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -29942,6 +30635,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "serde_yaml",
@@ -29971,6 +30665,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -30021,6 +30716,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "host-c-linux": [],
         "host-c-macos": [],
@@ -30225,6 +30921,9 @@
           "zeroize"
         ],
         "esp32-s3-tbeam": [
+          "zeroize"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "zeroize"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -30514,6 +31213,10 @@
           "alloc",
           "rand_core"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "rand_core"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "rand_core"
@@ -30714,6 +31417,10 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default",
           "std"
@@ -30871,6 +31578,9 @@
           "const_generics"
         ],
         "esp32-s3-tbeam": [
+          "const_generics"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "const_generics"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -31177,6 +31887,20 @@
           "socket-tcp",
           "socket-udp"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "async",
+          "medium-ethernet",
+          "multicast",
+          "proto-dhcpv4",
+          "proto-dns",
+          "proto-ipv4",
+          "proto-ipv6",
+          "socket",
+          "socket-dhcpv4",
+          "socket-dns",
+          "socket-tcp",
+          "socket-udp"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "async",
           "medium-ethernet",
@@ -31333,6 +32057,9 @@
         "esp32-s3-tbeam": [
           "all"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "all"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "all"
         ],
@@ -31398,6 +32125,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "somni-expr",
@@ -31420,6 +32148,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "somni-parser",
@@ -31603,6 +32332,9 @@
         "esp32-s3-tbeam": [
           "alloc"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc"
         ],
@@ -31667,6 +32399,11 @@
           "graphics"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "embedded-graphics-core",
+          "graphics"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "embedded-graphics-core",
           "graphics"
@@ -31738,6 +32475,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [
           "alloc",
@@ -31807,6 +32545,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -31882,6 +32621,9 @@
         "esp32-s3-tbeam": [
           "default"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "default"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "default"
         ],
@@ -31952,6 +32694,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -32037,6 +32780,10 @@
           "derive",
           "strum_macros"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "derive",
+          "strum_macros"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "derive",
           "strum_macros"
@@ -32080,6 +32827,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "strum_macros",
@@ -32192,6 +32940,9 @@
         "esp32-s3-tbeam": [
           "const-generics"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "const-generics"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "const-generics"
         ],
@@ -32252,6 +33003,9 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default"
         ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
@@ -32356,6 +33110,18 @@
           "visit-mut"
         ],
         "esp32-s3-tbeam": [
+          "clone-impls",
+          "default",
+          "derive",
+          "extra-traits",
+          "full",
+          "parsing",
+          "printing",
+          "proc-macro",
+          "quote",
+          "visit-mut"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "clone-impls",
           "default",
           "derive",
@@ -32542,6 +33308,18 @@
           "visit-mut"
         ],
         "esp32-s3-tbeam": [
+          "clone-impls",
+          "default",
+          "derive",
+          "extra-traits",
+          "full",
+          "parsing",
+          "printing",
+          "proc-macro",
+          "visit",
+          "visit-mut"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "clone-impls",
           "default",
           "derive",
@@ -33151,6 +33929,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "termcolor",
@@ -33999,6 +34778,22 @@
           "tokio-macros",
           "windows-sys"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "bytes",
+          "default",
+          "fs",
+          "io-util",
+          "libc",
+          "macros",
+          "mio",
+          "net",
+          "rt",
+          "socket2",
+          "sync",
+          "time",
+          "tokio-macros",
+          "windows-sys"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "bytes",
           "default",
@@ -34153,6 +34948,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "ios": [],
         "nrf52840": []
@@ -34570,6 +35366,11 @@
           "default",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "default",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "default",
@@ -34651,6 +35452,9 @@
         "esp32-s3-tbeam": [
           "parse"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "parse"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "parse"
         ]
@@ -34704,6 +35508,11 @@
           "std"
         ],
         "esp32-s3-tbeam": [
+          "alloc",
+          "default",
+          "std"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "alloc",
           "default",
           "std"
@@ -35295,6 +36104,19 @@
           "scan",
           "trouble-host-macros"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "central",
+          "default-packet-pool",
+          "default-packet-pool-mtu-512",
+          "default-packet-pool-size-32",
+          "default-packet-pool-size-8",
+          "derive",
+          "gatt",
+          "log",
+          "peripheral",
+          "scan",
+          "trouble-host-macros"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "central",
           "default-packet-pool",
@@ -35463,6 +36285,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "trouble-host-macros",
@@ -35680,6 +36503,9 @@
         "esp32-s3-tbeam": [
           "const-generics"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "const-generics"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "const-generics"
         ],
@@ -35740,6 +36566,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "ufmt-write",
@@ -35792,6 +36619,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "unicase",
@@ -35825,6 +36653,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "host-c-linux": [],
@@ -35880,6 +36709,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "unicode-segmentation",
@@ -35920,6 +36750,10 @@
           "default"
         ],
         "esp32-s3-tbeam": [
+          "cjk",
+          "default"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "cjk",
           "default"
         ],
@@ -35971,6 +36805,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "unsafe-libyaml",
@@ -36058,6 +36893,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -36230,6 +37066,12 @@
           "v4"
         ],
         "esp32-s3-tbeam": [
+          "default",
+          "rng",
+          "std",
+          "v4"
+        ],
+        "esp32-s3-xiao-esp32s3-plus": [
           "default",
           "rng",
           "std",
@@ -36425,6 +37267,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "nrf52840": []
       },
@@ -36506,6 +37349,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "halow-headless": [],
@@ -36547,6 +37391,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-headless": [],
         "host-c-linux": [],
@@ -38689,6 +39534,14 @@
           "parser",
           "std"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "ascii",
+          "binary",
+          "default",
+          "parser",
+          "std"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "ascii",
@@ -38979,6 +39832,10 @@
           "precomputed-tables",
           "static_secrets"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "precomputed-tables",
+          "static_secrets"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "precomputed-tables",
           "static_secrets"
@@ -39067,6 +39924,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "xtensa-lx",
@@ -39103,6 +39961,9 @@
         "esp32-s3-tbeam": [
           "float-save-restore"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "float-save-restore"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "float-save-restore"
         ]
@@ -39127,6 +39988,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "xtensa-lx-rt-proc-macros",
@@ -39342,6 +40204,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": []
       },
       "name": "zerocopy",
@@ -39612,6 +40475,12 @@
           "derive",
           "zeroize_derive"
         ],
+        "esp32-s3-xiao-esp32s3-plus": [
+          "alloc",
+          "default",
+          "derive",
+          "zeroize_derive"
+        ],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [
           "alloc",
           "default",
@@ -39741,6 +40610,7 @@
         "esp32-s3-heltec-v3": [],
         "esp32-s3-heltec-wireless-stick-lite-v3": [],
         "esp32-s3-tbeam": [],
+        "esp32-s3-xiao-esp32s3-plus": [],
         "esp32-s3-xiao-esp32s3-wio-sx1262": [],
         "halow-appliance-manager": [],
         "ios": [],

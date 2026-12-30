@@ -18,6 +18,13 @@ pub(crate) struct BoardFace<D, B> {
 
 pub(crate) enum S3UsbHardware {
     SerialJtag(USB_DEVICE<'static>),
+    #[cfg_attr(
+        not(feature = "lora"),
+        expect(
+            dead_code,
+            reason = "only SX1262 boards reach the host through a USB-UART bridge"
+        )
+    )]
     Uart {
         rx: esp_hal::uart::UartRx<'static, Async>,
         tx: esp_hal::uart::UartTx<'static, Async>,

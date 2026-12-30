@@ -567,6 +567,11 @@ pub const XIAO_ESP32S3_WIO_SX1262: MemoryProfile = MemoryProfile {
     ..T_BEAM_SUPREME
 };
 
+pub const XIAO_ESP32S3_PLUS: MemoryProfile = MemoryProfile {
+    id: MemoryProfileId("xiao-esp32s3-plus"),
+    ..HELTEC_V4_R8
+};
+
 pub const XIAO_ESP32_C6: MemoryProfile = MemoryProfile {
     id: MemoryProfileId("xiao-esp32-c6"),
     architecture: ProcessorArchitecture::RiscV32Imac,
@@ -684,7 +689,12 @@ const ESP_4_MIB_PARTITIONS: [EspPartitionBinding; 9] = [
     ESP_16_MIB_PARTITIONS[9],
 ];
 
-const ESP_16_MIB_PROFILES: [MemoryProfileId; 3] = [HELTEC_V4.id, HELTEC_V4_R8.id, HELTEC_E290.id];
+const ESP_16_MIB_PROFILES: [MemoryProfileId; 4] = [
+    HELTEC_V4.id,
+    HELTEC_V4_R8.id,
+    HELTEC_E290.id,
+    XIAO_ESP32S3_PLUS.id,
+];
 const ESP_16_MIB_AB_PROFILES: [MemoryProfileId; 1] = [HELTEC_V4_R8_AB.id];
 const ESP_8_MIB_PROFILES: [MemoryProfileId; 4] = [
     T_BEAM_SUPREME.id,

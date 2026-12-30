@@ -10,6 +10,7 @@ pub(crate) fn generate() {
         ("T_BEAM_SUPREME", "t-beam-supreme.webp"),
         ("XIAO_ESP32_C6", "xiao-esp32-c6.webp"),
         ("XIAO_ESP32S3_WIO_SX1262", "xiao-esp32s3-wio-sx1262.webp"),
+        ("XIAO_ESP32S3_PLUS", "xiao-esp32s3-plus.webp"),
         ("SENSECAP_SOLAR_NODE_P1", "sensecap-solar-node-p1.webp"),
         ("T_ECHO", "t-echo.webp"),
         (

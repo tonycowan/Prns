@@ -1083,14 +1083,14 @@ mod doctor_tests {
                 .into_iter()
                 .map(|board| board.slug.as_str())
                 .collect::<Vec<_>>(),
-            ["heltec-v4-r8", "heltec-e290"]
+            ["heltec-v4-r8", "heltec-e290", "xiao-esp32s3-plus"]
         );
         assert_eq!(
             indistinguishable_esp_boards(&catalog, catalog.board("heltec-e290").expect("E290"))
                 .into_iter()
                 .map(|board| board.slug.as_str())
                 .collect::<Vec<_>>(),
-            ["heltec-v4", "heltec-v4-r8"]
+            ["heltec-v4", "heltec-v4-r8", "xiao-esp32s3-plus"]
         );
         assert!(indistinguishable_esp_boards(
             &catalog,
@@ -1139,7 +1139,7 @@ mod doctor_tests {
         let mut two_board_catalog = catalog.clone();
         two_board_catalog
             .boards
-            .retain(|board| board.slug != "heltec-e290");
+            .retain(|board| !matches!(board.slug.as_str(), "heltec-e290" | "xiao-esp32s3-plus"));
         assert_eq!(
             indistinguishable_esp_boards(
                 &two_board_catalog,

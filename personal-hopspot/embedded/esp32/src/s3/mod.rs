@@ -146,9 +146,13 @@ use crate::storage::EngineStorageType;
 use personal_hopspot_core as screen;
 
 pub(crate) use crate::display_runtime::{
-    HeadlessBoardDisplay, ImmediateBoardDisplay, RetainedBoardDisplay, RetainedDisplayDevice,
-    S3BoardDisplay, S3DisplayRuntime, S3Presentation,
+    HeadlessBoardDisplay, S3BoardDisplay, S3DisplayRuntime, S3Presentation,
 };
+#[cfg(feature = "lora")]
+pub(crate) use crate::display_runtime::{
+    ImmediateBoardDisplay, RetainedBoardDisplay, RetainedDisplayDevice,
+};
+#[cfg(feature = "lora")]
 pub(crate) use crate::immediate_display::ImmediateDisplayDevice;
 #[cfg(feature = "lora")]
 pub(crate) use board::LoraRadio;
@@ -159,7 +163,9 @@ pub(crate) use board::{
 pub(crate) use entropy::{
     bootstrap_s3_runtime, runtime_entropy, S3EntropySource, S3RuntimeBootstrap, S3RuntimeEntropy,
 };
-pub(crate) use gnss::{GnssProvider, GnssShared, NoGnss};
+#[cfg(feature = "lora")]
+pub(crate) use gnss::GnssShared;
+pub(crate) use gnss::{GnssProvider, NoGnss};
 
 firmware_app_descriptor!();
 
